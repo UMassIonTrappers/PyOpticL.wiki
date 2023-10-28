@@ -1,1 +1,50 @@
-<img width="605" alt="Screenshot 2023-10-27 153838" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/d453f424-f2af-4d23-bdeb-72065db0a4da">
+<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/9b169333-a5e8-4257-9e03-2dce2c6f0db3">
+<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/a7bcb22c-bb26-4961-815b-541175d0591a">
+
+```
+from PyOptic import layout, optomech
+from datetime import datetime
+import numpy as np
+
+name = "ECDL"
+date_time = datetime.now().strftime("%m/%d/%Y")
+label = name + " " + date_time
+
+wavelength = 422e-6 #wavelength in mm
+grating_pitch_d = 1/2400
+littrow_angle = np.arcsin(wavelength/(2*grating_pitch_d))*180/np.pi
+
+base_dx = 7*layout.inch
+base_dy = 5*layout.inch
+base_dz = layout.inch
+gap = layout.inch/8
+
+input_x = 45
+input_y = 35
+
+if wavelength == 422e-6:
+    isolator = optomech.isolator_405
+elif wavelength == 674e-6:
+    isolator = optomech.isolator_670
+
+def ECDL(x=0, y=0, angle=0, mirror=optomech.mirror_mount_km05):
+
+    baseplate = layout.baseplate(base_dx, base_dy, base_dz, x=x, y=y, angle=angle, gap=gap, mount_holes=[[3,0],[0,4],[6,0],[4,4]], name=name, label=label)
+
+    beam = baseplate.add_beam_path(input_x, input_y, layout.cardinal['right'])
+
+    baseplate.place_element("Laser_diode_LT230P-B", optomech.km05_50mm_laser, input_x, input_y, layout.cardinal['right'])
+
+    baseplate.place_element_along_beam("Grating", optomech.grating_mount_on_mk05pm, beam, 0b1, layout.cardinal['left'], 40, littrow_angle=littrow_angle)
+
+    baseplate.place_element_along_beam("Input_Mirror_1", mirror, beam, 0b1, layout.turn['right-up'], x=6*layout.inch)
+    baseplate.place_element_along_beam("Input_Mirror_2", mirror, beam, 0b1, layout.turn['up-left'], y=3.5*layout.inch)
+    
+    baseplate.place_element_along_beam("Optical_Isolator", isolator, beam, 0b1, layout.cardinal['left'], 55, adapter_args=dict(mount_hole_dy=45))
+
+    baseplate.place_element_along_beam("Fiber Coupler", optomech.fiberport_mount_km05, beam, 0b1, layout.cardinal['right'], 65)
+
+if __name__ == "__main__":
+    ECDL()
+    layout.redraw()
+```
