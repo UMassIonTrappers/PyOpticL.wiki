@@ -22,6 +22,8 @@ gap = layout.inch/8
 input_x = 45
 input_y = 35
 
+mount_holes=[[3,0],[0,4],[6,0],[4,4]]
+
 if wavelength == 422e-6:
     isolator = optomech.isolator_405
 elif wavelength == 674e-6:
@@ -29,7 +31,7 @@ elif wavelength == 674e-6:
 
 def ECDL(x=0, y=0, angle=0, mirror=optomech.mirror_mount_km05):
 
-    baseplate = layout.baseplate(base_dx, base_dy, base_dz, x=x, y=y, angle=angle, gap=gap, mount_holes=[[3,0],[0,4],[6,0],[4,4]], name=name, label=label)
+    baseplate = layout.baseplate(base_dx, base_dy, base_dz, x=x, y=y, angle=angle, gap=gap, mount_holes=mount_holes, name=name, label=label)
 
     beam = baseplate.add_beam_path(input_x, input_y, layout.cardinal['right'])
 
