@@ -48,7 +48,8 @@ def Rb_SAS(x=0, y=0, angle=0, mirror=optomech.mirror_mount_km05):
                                        beam_index=0b110, distance=2.75*layout.inch, angle=layout.cardinal['left'])
 
     baseplate.place_element_along_beam("Beam_Splitter_2", optomech.pbs_on_skate_mount, beam,
-                                       beam_index=0b110, distance=2.75*layout.inch, angle=layout.cardinal['left'], invert=True)
+                                       beam_index=0b110, distance=2.75*layout.inch, angle=layout.cardinal['left'],
+                                       invert=True)
 
     baseplate.place_element_along_beam("Photodetector", optomech.photodetector_pda10a2, beam,
                                        beam_index=0b1100, distance=0.75*layout.inch, angle=layout.cardinal['right'])
@@ -56,7 +57,8 @@ def Rb_SAS(x=0, y=0, angle=0, mirror=optomech.mirror_mount_km05):
     baseplate.place_element_along_beam("pump_mirror_1", mirror, beam,
                                        beam_index=0b111, distance=1.5*layout.inch, angle=layout.turn['up-left'])
     baseplate.place_element_along_beam("Half_waveplate_pump", optomech.rotation_stage_rsp05, beam,
-                                       beam_index=0b111, distance=2.5*layout.inch, angle=layout.cardinal['left'], invert=True)
+                                       beam_index=0b111, distance=2.5*layout.inch, angle=layout.cardinal['left'],
+                                       invert=True)
     baseplate.place_element_along_beam("pump_mirror_2", mirror, beam,
                                        beam_index=0b111, distance=3*layout.inch, angle=layout.turn['left-down'])
 
