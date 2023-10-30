@@ -41,7 +41,7 @@ input_y = 1.5*layout.inch
 The footprint of a given baseplate is defined by the **dx** and **dy** parameters with a **gap** distance removed from all sides. Because of this, the **dx** and **dy** parameters more so define the space allotted to the baseplate rather than its physical size. The **gap** defines the tolerance around the baseplate such that two can be mounted directly next to one another without issue.  
 
 **Next we can start building our layout**  
-Everything we add to our layout should be defined inside of a function it can be imported into other files.
+Everything we add to our layout should be defined inside of a function so it can be imported into other files.
 ```
 def example_baseplate(x=0, y=0, angle=0):
 
