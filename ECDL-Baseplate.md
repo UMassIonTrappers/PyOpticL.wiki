@@ -40,7 +40,8 @@ def ECDL(x=0, y=0, angle=0, mirror=optomech.mirror_mount_km05):
                             x=input_x, y=input_y, angle=layout.cardinal['right'])
 
     baseplate.place_element_along_beam("Grating", optomech.grating_mount_on_mk05pm, beam,
-                                       beam_index=0b1, distance=40, angle=layout.cardinal['left'], littrow_angle=littrow_angle)
+                                       beam_index=0b1, distance=40, angle=layout.cardinal['left'],
+                                       littrow_angle=littrow_angle)
 
     baseplate.place_element_along_beam("Input_Mirror_1", mirror, beam,
                                        beam_index=0b1, x=6*layout.inch, angle=layout.turn['right-up'])
@@ -48,7 +49,8 @@ def ECDL(x=0, y=0, angle=0, mirror=optomech.mirror_mount_km05):
                                        beam_index=0b1, y=3.5*layout.inch, angle=layout.turn['up-left'])
     
     baseplate.place_element_along_beam("Optical_Isolator", isolator, beam,
-                                       beam_index=0b1, distance=55, angle=layout.cardinal['left'], adapter_args=dict(mount_hole_dy=45))
+                                       beam_index=0b1, distance=55, angle=layout.cardinal['left'],
+                                       adapter_args=dict(mount_hole_dy=45))
 
     baseplate.place_element_along_beam("Fiber Coupler", optomech.fiberport_mount_km05, beam,
                                        beam_index=0b1, distance=65, angle=layout.cardinal['right'])
