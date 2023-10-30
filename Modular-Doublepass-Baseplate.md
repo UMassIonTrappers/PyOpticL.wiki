@@ -69,3 +69,8 @@ if __name__ == "__main__":
     doublepass()
     layout.redraw()
 ```
+
+## Testing  
+
+3D printed doublepass baseplate in use within optical setup
+<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/bcec73b6-b197-4c15-ab84-5962ccb32dcf">
