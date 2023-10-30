@@ -99,7 +99,7 @@ Whenever a beam splits, a zero is added to the index of the transmitted beam and
 This image should help demostrate the structure:  
 <img width="446" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/680ccded-473d-490b-96a3-f2527fd114df">
 
-The ability to define different placement conditions can also be very helpful for both dynamic baseplate designs or specific components.  
+The ability to define different placement conditions can also be very helpful for both dynamic baseplate designs and specific components.  
 As can be seen in the example script, something like a fiberport can be defined by an x coordinate rather than a distance to ensure it is always placed at the edge of the baseplate.
 
 One last thing to note is the use of the layout.turn dictionary for mirror angles.  
