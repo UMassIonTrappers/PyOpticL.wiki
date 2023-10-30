@@ -59,3 +59,7 @@ if __name__ == "__main__":
     ECDL()
     layout.redraw()
 ```
+
+## Testing  
+3D printed version ready for initial testing  
+<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/ade01d2c-99c3-4e50-8a99-1446ed10fab9">
