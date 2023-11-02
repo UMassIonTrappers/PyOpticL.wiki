@@ -1,4 +1,4 @@
-### Quickstart Guide
+## Quickstart Guide
 **Our goal in this guide is to create this simple example baseplate**  
 
 <img height="350" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/91bd888c-445e-4395-8226-3a4cbce72092">
@@ -66,8 +66,8 @@ The first two arguments of any component placement function are:
 * The object class for the type of component desired  
 All available object classes can be found under the [Optomech section of the docs](https://github.com/UMassIonTrappers/PyOptic/tree/main/docs#optomech)  
 
-How you define the position of the part can vary  
-Both the beam and input fiberport are placed using an x, y coordinate and angle  
+How you define the position of the part can vary.  
+Both the beam and input fiberport are placed using an x, y coordinate and angle.  
 The rest of the parts will be defined along the beam instead:
 ```
     # add splitter component along beam, 40 mm from beam input
@@ -171,3 +171,92 @@ Once you've run your script once it will then also appear in the "Macro" > "Rece
 Or you can re-run your last macro with Ctrl-Shift-1
 
 **Congratulations! You're ready to start making your own layouts in PyOptic, so get making!**
+
+## Model Import Guide
+
+**For this guide we'll be importing the Polaris mirror mount model K05S1:**  
+<img width="300" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/6730be2a-073a-4921-9e2c-d618a65865f0">  
+
+**We'll start by getting the model for our component into FreeCAD**  
+First, download the STEP file for the component from the Thorlabs website:  
+https://www.thorlabs.com/thorproduct.cfm?partnumber=POLARIS-K05S1  
+
+Now in FreeCAD, go to File > Open and select the STEP file.  
+
+Next we need to rename the object to the same name as the STEP file which it was imported from.  
+First, you may need to enable the combo view in FreeCAD, this can be done by enabling it in View > Panels.  
+
+Now you can right-click the object and select rename:  
+<img width="200" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/905feb18-2e40-4289-870a-f21e645b4501">
+
+**We're now ready to start orienting the component**  
+There are two factors used to get orientation, a selection around the optical center or mount point and the camera facing.  
+
+The first step should be defining the center point.  
+This can be done in several ways depending on the geometry, however the general idea is to select edges or points that frame the optical center.  
+Different kinds of selections provide different information about the center location.
+* If you select a point it will use the coordinates of the point
+* If you select a straight edge it will use the center of the edge
+* If you select a circular edge it will use the center of the circle it outlines
+
+If you select multiple edges or points, it will take all the positions acquired from the rules above and average them.  
+If this doesn't seem clear yet don't worry, the guide will cover examples of the different selection options.  
+
+For any optical component, the center should be defined as the optical center.  
+For mounts and other components, centering it on a mounting region is usually best.  
+
+For our case, we're dealing with a mirror mount, so we want to define the center as the center of the backplane the mirror will rest against.  
+To do this, we'll select the circular edges around this backplane:  
+<img width="300" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/cc3e64f1-1b4f-4650-9186-1fb630e545ef">  
+Make sure to keep these edges selected until after the orientation is complete.  
+
+Our next task is to define the correct rotation of the part.  
+All you need to do is orient the FreeCAD viewer such that the "front" of the component is facing you.  
+In general, this means with the normal of the optic facing you and the post mounting facing down:  
+<img width="300" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/ec2e2021-4710-4dda-a5cd-5667e8b0a10e">  
+This facing needs to be exact, so once you've got it close you should click the appropriate face on the FreeCAD camera orientation cube to align perfectly to that face:  
+<img width="100" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/72b766ba-cf0b-4bd1-a1fb-782b6f479d71">  
+
+Once this is all done you can go to the PyOptic toolbar and run the "Get Orientation" function:  
+<img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/fb5acc6a-cd2a-4907-a28b-4c5574e0e486">  
+
+You should now see the model re-orient itself according to your specifications.  
+The "front" of the model should now be on the right face as defined in FreeCAD.  
+By enabling the origin crossing in View > Toggle axis cross, you can check if the center is where you expect.  
+<img width="350" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/aee1fdd1-b3ba-4a52-b49e-b4df57c07134">
+
+
+You should also notice an output like this in the FreeCAD console:  
+```_orient_stl("POLARIS-K05S1-Step.stl", (90, 0, -90), (-4.514, 0.254, -0.254))"```   
+This is the command you'll use when adding this model into a PyOptic component.  
+For convenience, the STL for the model is automatically exported to the library when the orientation function is run.  
+Note that for something like mirrors there may need to be an additional offset based on the mirror thickness which should be handled in your component function.  
+
+**Now that the component is oriented, we can check the mounting positions**
+
+In this case, the mirror mount has one bolt hole and two alignment pins which need to be measured.  
+
+The selection rules here are exactly the same as those for getting the center earlier.  
+Let's start with the bolt hole.  
+As you can see, the hole is recessed a bit so we can't use it's edges directly:  
+<img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/7cf7f288-02e0-42bb-8722-9f7dfd0b7335">
+
+Instead, we can select the two lines on the bottom which perfectly frame this hole:  
+<img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/e5775dc5-20c2-43e7-90c4-f3b18eed9dcd">  
+This selection will give us the half-way point between the centers of the two lines, which also corresponds to the mount location.  
+
+You can then run the "Get Position" function in the PyOptic toolbar:  
+<img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c91c39c1-cbbd-4faf-9c0b-3202372bc615">  
+
+You should see an output in the console like this:  
+```(-8.017, 0, -12.7)```  
+This represents the x, y, and z offset between the mount hole and the center we defined earlier.  
+So this translation can be used directly in the drilling positions for the part in PyOptic.  
+
+This process can be repeated for the two alignment pins.  
+However, the left pin gives us a good example of how we can define the same position using different selections:  
+<img height="200" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/9e279000-a227-4f79-a062-cf434c22a47f">
+<img height="200" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/95184794-a794-4b79-be58-9a786ca3885a">  
+These two selections both output the same center point of the pin slot.  
+
+**Congradulations! You can now import new models into PyOptic. Check out the [optomech library](https://github.com/UMassIonTrappers/PyOptic/blob/main/PyOptic/optomech.py) for examples on how to create full PyOptic components.**
