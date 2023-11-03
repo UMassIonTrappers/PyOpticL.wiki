@@ -181,13 +181,10 @@ Or you can re-run your last macro with Ctrl-Shift-1
 First, download the STEP file for the component from the Thorlabs website:  
 https://www.thorlabs.com/thorproduct.cfm?partnumber=POLARIS-K05S1  
 
+Ensure the name of the STEP file is clear and not augmented as this will be used for stl naming automatically.  
+For example, our file is named "POLARIS-K05S1-Step.step", so ensure it's not "POLARIS-K05S1-Step(2).step" or similar.  
+
 Now in FreeCAD, go to File > Open and select the STEP file.  
-
-Next we need to rename the object to the same name as the STEP file which it was imported from.  
-First, you may need to enable the combo view in FreeCAD, this can be done by enabling it in View > Panels.  
-
-Now you can right-click the object and select rename:  
-<img width="200" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/905feb18-2e40-4289-870a-f21e645b4501">
 
 **We're now ready to start orienting the component**  
 There are two factors used to get orientation, a selection around the optical center or mount point and the camera facing.  
