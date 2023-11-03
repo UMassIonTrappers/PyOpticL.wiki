@@ -227,7 +227,7 @@ By enabling the origin crossing in View > Toggle axis cross, you can check if th
 
 
 You should also notice an output like this in the FreeCAD console:  
-```_orient_stl("POLARIS-K05S1-Step.stl", (90, 0, -90), (-4.514, 0.254, -0.254))"```   
+```_import_stl("POLARIS-K05S1-Step.stl", (90, 0, -90), (-4.514, 0.254, -0.254))"```   
 This is the command you'll use when adding this model into a PyOptic component.  
 For convenience, the STL for the model is automatically exported to the library when the orientation function is run.  
 Note that for something like mirrors there may need to be an additional offset based on the mirror thickness which should be handled in your component function.  
