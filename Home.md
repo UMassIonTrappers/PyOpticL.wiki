@@ -158,7 +158,10 @@ if __name__ == "__main__":
     layout.redraw()
 ```
 
-Launch FreeCAD and navigate to "Macro" > "Macros ..."  
+Launch FreeCAD and open a new document:  
+<img width="218" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/b7f42c17-0c3d-41cf-80d3-b917ff01af9b">  
+
+Navigate to "Macro" > "Macros ..."  
 <img width="206" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c89f2e84-e3f1-493b-bf53-f65630b40073">
 
 Select the location of your script in the "User macros location:" bar  
@@ -215,6 +218,7 @@ This facing needs to be exact, so once you've got it close you should click the 
 <img width="100" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/72b766ba-cf0b-4bd1-a1fb-782b6f479d71">  
 
 Once this is all done you can go to the PyOptic toolbar and run the "Get Orientation" function:  
+<img width="191" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/7d8125ad-1fec-47c6-a68b-d80c2eb2f07f">
 <img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/fb5acc6a-cd2a-4907-a28b-4c5574e0e486">  
 
 You should now see the model re-orient itself according to your specifications.  
