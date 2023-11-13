@@ -1,6 +1,7 @@
 
-<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/a6e961d7-f0a2-4776-be7e-f3fcfd5483c0">
-<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/4ee6b364-c2b7-42e8-9ba5-2a4262be6460">
+<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/ad654e27-2b6b-42a7-b8f5-9024cad62445">
+<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/c3620901-52de-463e-bb99-1e643f225422">
+
 
 ```
 from PyOptic import layout, optomech
