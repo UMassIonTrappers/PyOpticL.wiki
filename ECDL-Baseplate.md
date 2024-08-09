@@ -14,6 +14,7 @@ label = name + " " + date_time
 wavelength = 422e-6 #wavelength in mm
 grating_pitch_d = 1/3600
 littrow_angle = np.arcsin(wavelength/(2*grating_pitch_d))*180/np.pi
+
 print(littrow_angle)
 
 base_dx = 6*layout.inch
@@ -59,5 +60,5 @@ if __name__ == "__main__":
 ```
 
 ## Testing  
-3D printed version ready for initial testing  
-<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/ade01d2c-99c3-4e50-8a99-1446ed10fab9">
+3D printed version in use  
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9e985c60-2e8f-4944-be1b-108e026c36a4">
