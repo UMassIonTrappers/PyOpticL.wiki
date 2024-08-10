@@ -1,6 +1,4 @@
-<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/0a46ef0f-391f-462f-a8eb-6f02ccd7d7bb">
-<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/1bd11e6d-1cfd-4a76-a348-973de9da4755">
-
+![image](https://github.com/user-attachments/assets/e32fcc74-2284-4642-9b2f-93eaa7f31c96)
 
 ```
 from PyOptic import layout, optomech
