@@ -1,6 +1,17 @@
 <img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/0e27c6fc-ece2-4bf0-b7b0-84776b9fd8c1">
 <img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/ffd96be9-1727-477e-8255-c3d994a81d3a">
 
+
+
+## Saturated Absorption Spectroscopy
+
+To demonstrate stable single mode operation of the ECDL we use it to observe saturated absorption spectroscopy (SAS). SAS is commonly used to lock and stablize lasers using an atomic transition. We note that _many_ other examples of small SAS setups exist\cite{knappe2007microfabricated, kurbis2020extended, madkhaly2021performance, christ2024additive} and are commercially available \cite{sas_thorlabs,sas_vescent}.
+
+Here we create the entire saturated absorption spectroscopy (SAS) layout using PyOpticL, and build the 1/2 mounted optics plate. 
+Similar to other baseplates, two optional input mirrors allow downstream alignment and a half waveplate allows power to be branched off with a polarizing beam splitter. A beam sampler then reflects a small amount of light to traverse the Rb cell as a 'probe' beam. A half waveplate rotates the vertical polarization to horizontal so it can transmit through the final PBS and be detected by the photodiode. The rest of the optical power transmits the beam sampler as the 'pump' beam, with two mirrors for alignment and a PBS to allow counter propagation. The pump beam saturates the excitation of the vapor atoms at zero velocity relative to the pump for Doppler free spectroscopy. The pump power can optionally be reused by fiber coupling to a wavemeter.
+
+The frequency was tuned by applying a high voltage (up to 150V) to the PZT and enabled mode hop free tuning over 1 GHz. Synchronous ramping with the current controller could allow broader mode hop free tuning\cite{dutta2012mode}. This allowed the laser to be tuned to the resonance of rubidium and enabled capture of Doppler free peaks. 
+
 ```
 from PyOptic import layout, optomech
 from datetime import datetime
