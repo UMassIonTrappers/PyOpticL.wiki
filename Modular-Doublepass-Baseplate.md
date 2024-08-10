@@ -2,6 +2,14 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/2dbed2ff-03ed-4fd2-b572-4514e0f3aea5">
 
 
+Double-pass AOM configurations are a common method for precise frequency and amplitude control over hundreds of MHz and are used in innumerable AMO experiments. Two optional input mirrors allow realignment of the input beam and a half waveplate allows precise control of how much power is sent into the baseplate from the PBS and how much transmits to subsequent base plates. Two input mirrors after the PBS, enable independent alignment into the AOM (Isomet). Unlike a single pass AOM configuration, a lens is placed a focal length away from the AOM so all diffracted beams are parallel to the input beam. Upon retro-reflection by a mirror, a 2nd 'pass' through the AOM then exactly cancels out the diffraction angle of the 1st pass so that the output laser beam counter-propagates with the original input beam, independent of the frequency sent to the AOM. This output beam now has precisely twice the frequency added from each pass through the AOM. The lens in the retro-reflection path also focuses the laser beamwaists, so the retro-reflection mirror must be placed a focal length away from the lens to ensure the output beam is collimated. 
+
+To prevent undiffracted light from getting into the output beam, an iris blocks the zeroth order beam (and unwanted diffraction orders) just before the retro-reflection mirror, near where the beams focus but leaving space for a power meter probe.
+For our application, the rubidium transition we're locking to is 440 MHz red detuned from the strontium ion transition, so the angle of the AOM and the iris are aligned to transmit the `+1' diffraction order (diffracted _away _from the RF input port). The design can also be reconfigured for the `-1' order by sliding the iris toward the AOM RF input port and optimizing the AOM angle. 
+To enable spatial separation of the counter-propagating output beam, a quarter waveplate is inserted into the retro-reflection path to rotate the input vertical polarization to horizontal so that the output beam transmits the initial PBS. Last, two mirrors are used to couple light into the fiberport to send the trapped ion.
+
+Code:
+
 ```
 from PyOpticL import layout, optomech
 from datetime import datetime
