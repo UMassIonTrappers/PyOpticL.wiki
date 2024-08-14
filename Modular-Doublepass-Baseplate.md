@@ -110,5 +110,5 @@ if __name__ == "__main__":
 ```
 ## Testing  
 
-3D printed doublepass baseplate in use within optical setup
-<img width="900" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/bcec73b6-b197-4c15-ab84-5962ccb32dcf">
+3D printed doublepass baseplate in use in conjunction with PyOpticL ECDL
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f78b27cf-6caf-43dc-b396-f1f59e2224b9">
