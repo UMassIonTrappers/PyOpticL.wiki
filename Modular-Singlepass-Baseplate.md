@@ -1,0 +1,15 @@
+A **Single Pass AOM** (Acousto-Optic Modulator) modular design, referred to as **singlepass** here, is an optical device that utilizes the acousto-optic effect to modulate a laser beam once. Diffracted lasers with shifts in both beam direction and frequency are generated after the light passes through the AOM.
+
+The CAD design for **singlepass** includes the following components:
+- A pair of input mirrors for alignment.
+- An AOM for acousto-optic modulation (**Isomet M1250-T200L-0.5**).
+- A pair of lenses for beam diameter reduction.
+- A half-wave plate combined with a polarizing beam splitter to control the pass-through power.
+- A pair of output mirrors at the end of the system.
+- An iris with a slot, allowing the user to select the output light order.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/87c3514b-c56f-4422-8923-ac2075cf0b6f" alt="Single pass" width="45%" />
+  <img src="https://github.com/user-attachments/assets/5e2617d4-ab91-4827-8d36-b17e2d2d6f79" alt="Single pass real" width="45%" />
+</p>
+
