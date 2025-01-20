@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/e32fcc74-2284-4642-9b2f-93eaa7f31c96)
 
 
-
+## Extended Cavity Diode Laser
 An **Extended Cavity Diode Laser** is a type of diode laser in which a laser diode is placed with a reflective optical diffraction grating. The diode itself and the grating form the optical cavity for coherent lasing.
 
 In the FreeCAD design, we modeled the following components:
@@ -19,7 +19,7 @@ The picture includes both the CAD model and an actual device built from it. A ba
 
 The baseplate aims to place an isolator after ECDL. Alignment and re-shaping beam spot are also involved in. The design includes a pair of input mirrors for alignment, a pair of cylindrical lenses for collimation, and an isolator in the output for optical isolation.
 
-## Testing  
+## Implementation
 3D printed version in use  
 <p align="center">
   <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
