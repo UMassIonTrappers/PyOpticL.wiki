@@ -9,7 +9,7 @@ The CAD design includes the following components:
 - A retro mirror and a pair of output mirrors.
 - Fiber ports for both the input and output of the system (optional).
 
-### Key Placement Details:
+### Key Placement Details
 - The lens should be positioned between the AOM and the retro mirror, with its focal length determining the distance.
 - The quarter-wave plate should be placed between the retro mirror and the lens to minimize reflections from the lens surface, which could cause unwanted light leakage when the beam needs to be turned off.
 - The iris should be carefully positioned to completely block the zeroth-order light, ensuring that only the diffracted light is transmitted.
