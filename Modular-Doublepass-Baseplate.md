@@ -1,5 +1,3 @@
-### Double pass (50mm, 100mm lens models)
-
 A **Double Pass AOM** (Acousto-Optic Modulator) modular design, referred to as **doublepass** here, is an optical device that utilizes the acousto-optic effect to modulate a laser beam twice. This is achieved by using a retro mirror to send the modulated light back through the AOM for a second modulation. The angle shift introduced by the first pass is canceled, and the modulation frequency range is effectively doubled. This configuration is commonly used in Atomic, Molecular, and Optical (AMO) physics experiments.
 
 The CAD design includes the following components:
@@ -11,7 +9,7 @@ The CAD design includes the following components:
 - A retro mirror and a pair of output mirrors.
 - Fiber ports for both the input and output of the system (optional).
 
-**Key Placement Details**:
+### Key Placement Details:
 - The lens should be positioned between the AOM and the retro mirror, with its focal length determining the distance.
 - The quarter-wave plate should be placed between the retro mirror and the lens to minimize reflections from the lens surface, which could cause unwanted light leakage when the beam needs to be turned off.
 - The iris should be carefully positioned to completely block the zeroth-order light, ensuring that only the diffracted light is transmitted.
