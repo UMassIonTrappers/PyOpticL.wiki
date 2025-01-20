@@ -13,7 +13,7 @@ In the FreeCAD design, we modeled the following components:
 
 The tuning mechanism in space is ensured by a Thorlabs mount part **KM100PM**. The cover box also plays a critical role in laser stability, based on practical operating experience.
 
-The baseplate aims to place an isolator after ECDL. Alignment and re-shaping beam spot are also involved in. The design includes a pair of input mirrors for alignment, a pair of cylindrical lenses for collimation, and an isolator in the output for optical isolation.
+The baseplate aims to place an isolator after ECDL. Alignment and beam spot re-shaping are also involved in the functionality. The design includes a pair of input mirrors for alignment, a pair of cylindrical lenses for collimation, and an isolator in the output for optical isolation.
 
 ## Implementation
 3D printed version in use  
