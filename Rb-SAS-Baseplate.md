@@ -1,4 +1,7 @@
-### Rb SAS
+
+![image](https://github.com/user-attachments/assets/ed3e2147-0762-4893-af49-e2ceab94d233)
+
+**Rb SAS**
 To demonstrate stable single-mode operation of the **ECDL**, we use it for **saturated absorption spectroscopy (SAS)**, a common technique for locking and stabilizing lasers via atomic transitions.
 
 The entire SAS setup is built using PyOpticL in a 1/2 mounted optics standard. The layout includes the following components:
