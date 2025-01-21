@@ -182,7 +182,7 @@ Or you can re-run your last macro with Ctrl-Shift-1
 **Congratulations! You're ready to start making your own layouts in PyOptic, so get making!**
 
 
-## Workbench Functions with FreeCAD:
+## Workbench Functions:
 * **Re-Run Last Macro** - Clears and re-draws last baseplate, great for quickly checking changes
 * **Recalculate Beam Path** - Useful to check beam paths when applying in-editor modifications
 * **Toggle Component Visibility** - Easily hide all beams and components
@@ -194,6 +194,7 @@ Or you can re-run your last macro with Ctrl-Shift-1
 * **Get Position** - Measure offsets and mount locations from oriented STEP file
 
 (These functions can also be scripted into macros if desired)
+
 
 ## Model Import Guide
 
