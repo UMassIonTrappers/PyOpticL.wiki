@@ -1,5 +1,7 @@
+<p align="center">
+<img src="https://github.com/user-attachments/assets/027600fa-0a0e-4a70-8e01-04e5190328b3" alt="Rb SAS Real" width="75%" />
 
-![image](https://github.com/user-attachments/assets/ed3e2147-0762-4893-af49-e2ceab94d233)
+</p>
 
 **Rb SAS**
 To demonstrate stable single-mode operation of the **ECDL**, we use it for **saturated absorption spectroscopy (SAS)**, a common technique for locking and stabilizing lasers via atomic transitions.
