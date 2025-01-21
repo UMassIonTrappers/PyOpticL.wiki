@@ -282,3 +282,6 @@ However, the left pin gives us a good example of how we can define the same posi
 These two selections both output the same center point of the pin slot.  
 
 **Congradulations! You can now import new models into PyOptic. Check out the [optomech library](https://github.com/UMassIonTrappers/PyOptic/blob/main/PyOptic/optomech.py) for examples on how to create full PyOptic components.**
+
+### Video Guide for Importing and Drawing
+https://drive.google.com/drive/folders/1E4_8dGLtVd1rN2JASJehOGnqNn24W2oE?usp=sharing
