@@ -285,4 +285,17 @@ These two selections both output the same center point of the pin slot.
 **Congratulations! You can now import new models into PyOptic. Check out the [optomech library](https://github.com/UMassIonTrappers/PyOptic/blob/main/PyOptic/optomech.py) for examples on how to create full PyOptic components.**
 
 ## Video Guide for Importing and Drawing
-https://drive.google.com/drive/folders/1E4_8dGLtVd1rN2JASJehOGnqNn24W2oE?usp=sharing
+**Importing Demo**
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1EsDn975QtS3RbcAuYvVXQFTkRPD-vQxq/view?usp=drive_link">
+    <img src="https://github.com/UMassIonTrappers/PyOpticL/blob/red_stone/import%20testing%20icon.png" width="450"/>
+  </a>
+</p>
+
+**Create Drawing Demo**
+<p align="center">
+  <a href="https://drive.google.com/file/d/1BhiUFSxeToMtY0VA3zvfTcdjwO41GlLA/view?usp=drive_link">
+    <img src="https://github.com/UMassIonTrappers/PyOpticL/blob/red_stone/create%20drawing%20icon.png" width="450"/>
+  </a>
+</p>
