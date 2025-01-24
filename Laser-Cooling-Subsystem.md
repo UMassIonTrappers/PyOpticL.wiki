@@ -1,6 +1,6 @@
 The **Laser Cooling Subsystem** is designed for cooling ions. It employs **Saturation Absorption Spectroscopy (SAS)** to stabilize the laser frequency and uses a **Double Pass** system to modulate the frequency. The main components of this system are:
 
-- **Source Box** to model a commercial the laser.
+- **Source Box** to model a commercial the laser, which is close to topica laser box.
 - **Periscope** for beam alignment.
 - **Telescope** for focusing the laser.
 - **Rb SAS** for stabilizing the laser frequency using Saturation Absorption Spectroscopy.
