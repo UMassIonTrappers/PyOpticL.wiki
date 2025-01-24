@@ -12,7 +12,7 @@ The CAD design includes the following components:
 <img src="https://github.com/user-attachments/assets/da429156-af38-42de-a8d9-111353d788fd" alt="doublepass_f50_real" width="55%" />
 </p>
 
-### Key Placement Details
+# Key Placement Details
 - The lens should be positioned between the AOM and the retro mirror, with its focal length determining the distance.
 - The quarter-wave plate should be placed between the retro mirror and the lens to minimize reflections from the lens surface, which could cause unwanted light leakage when the beam needs to be turned off.
 - The iris should be carefully positioned to completely block the zeroth-order light, ensuring that only the diffracted light is transmitted.
