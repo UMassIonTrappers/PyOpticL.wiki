@@ -1,8 +1,8 @@
 The **Photoionization Laser Subsystem** is originally designed for experiments with **88Sr+**. It supports wavelengths of **405 nm** or **461 nm** for **88Sr+** ionization. The system includes several baseplates, such as:
 
-- **Source Box** (simulating a commercial laser)
+- **Source Box** for simulating a commercial laser, which is close to topica laser box 
 - **Periscope**
-- **Single Pass** (can function as a switch)
+- **Single Pass** to function as a switch
 - **Beam Pickoff**
 
 The system operates as a laser monitored by a wavemeter, with a real-time switch provided by the **Single Pass** component.
