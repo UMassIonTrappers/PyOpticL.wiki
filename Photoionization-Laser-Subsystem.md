@@ -8,7 +8,7 @@ The **Photoionization Laser Subsystem** is originally designed for experiments w
 The system operates as a laser monitored by a wavemeter, with a real-time switch provided by the **Single Pass** component.
 ![image](https://github.com/user-attachments/assets/31a40cea-9fa8-42eb-a671-a6b3d31e18bd)
 
-## Function
+**Function**
 
 ```python
 def PI_subsystem(x=0, y=0, angle=0, thumbscrews=True):
