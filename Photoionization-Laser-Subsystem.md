@@ -1,6 +1,3 @@
-# Photoionization Laser Subsystem
-
-
 The **Photoionization Laser Subsystem** is originally designed for experiments with **88Sr+**. It supports wavelengths of **405 nm** or **461 nm** for **88Sr+** ionization. The system includes several baseplates, such as:
 
 - **Source Box** (simulating a commercial laser)
