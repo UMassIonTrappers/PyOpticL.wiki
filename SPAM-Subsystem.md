@@ -1,4 +1,4 @@
-The **SPAM Subsystem** is designed for **state preparation and measurement** (SPAM) of **Zeeman qubits**. This setup is used for precise prepare and measure the zeemann qubit states. 
+The **SPAM Subsystem** is designed for **state preparation and measurement** (SPAM) of **Zeeman qubits**. This setup is used to precise prepare and measure the zeemann qubit states. 
 
 In **88Sr**, the system utilizes a **674 nm laser** and includes several optical components, such as:
 
