@@ -1,11 +1,12 @@
-The **Photoionization Laser Subsystem** is originally designed for experiments with **88Sr+**. It supports wavelengths of **405 nm** or **461 nm** for **88Sr+** ionization. The system includes several baseplates, such as:
+**Photoionization Laser Subsystem**:
+- **Laser** (layout similar to Toptica DL Pro)
+- **Periscope** (to lower laser to height of baseplates)
+- **Single Pass** for very fast switching and frequency control
+- **Beam Pickoff** to monitor wavelength
 
-- **Source Box** for simulating a commercial laser, which is close to topica laser box 
-- **Periscope**
-- **Single Pass** to function as a switch
-- **Beam Pickoff**
+For a <sup>88</sup>Sr<sup>+</sup> trapped ion apparatus it uses wavelengths of 405 nm and/or 461 nm for photoionization.
+However, it could be utilized for many applications. 
 
-The system operates as a laser monitored by a wavemeter, with a real-time switch provided by the **Single Pass** component.
 ![image](https://github.com/user-attachments/assets/31a40cea-9fa8-42eb-a671-a6b3d31e18bd)
 
 **Function**
