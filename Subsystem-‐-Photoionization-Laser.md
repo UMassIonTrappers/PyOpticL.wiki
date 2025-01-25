@@ -1,11 +1,10 @@
-**Photoionization Laser Subsystem**:
-- **Laser** (layout similar to Toptica DL Pro)
+## Photoionization Laser Subsystem:
+- **Laser** ECDL
 - **Periscope** (to lower laser to height of baseplates)
 - **Single Pass** for very fast switching and frequency control
 - **Beam Pickoff** to monitor wavelength
 
-For a <sup>88</sup>Sr<sup>+</sup> trapped ion apparatus it uses wavelengths of 405 nm and/or 461 nm for photoionization.
-However, it could be utilized for many applications. 
+For a <sup>88</sup>Sr<sup>+</sup> trapped ion apparatus two subsystems are required for photoionization, one at 405 nm and one at 461 nm.
 
 ![image](https://github.com/user-attachments/assets/31a40cea-9fa8-42eb-a671-a6b3d31e18bd)
 
