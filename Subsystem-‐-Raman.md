@@ -1,9 +1,8 @@
-The **Raman Subsystem** is designed for experiments requiring a Raman laser setup. The system includes several key components:
-
-- **ECDL** (External Cavity Diode Laser) for generating the Raman laser.
-- **ECDL Isolator Baseplate** for optical isolation.
-- **Two Single Passes** for generating the detuned two beams from one laser.
-- **Beam Pickoff** for monitoring the frequency of the laser.
+## **Raman Subsystem**:
+1. **ECDL** (External Cavity Diode Laser).
+1. **Isolator Baseplate** for optical isolation.
+1. **Multiple Single Pass baseplates** for generating multiple Raman beams.
+1. **Beam Pickoff** for monitoring the frequency of the laser.
 ![image](https://github.com/user-attachments/assets/9e6107f1-1550-4617-845a-162440e9b035)
 
 **Function**
