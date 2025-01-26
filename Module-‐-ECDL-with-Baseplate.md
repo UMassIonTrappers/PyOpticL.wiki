@@ -17,10 +17,10 @@ ECDL components (with part names we use):
 The Thorlabs **KM100PM** is used to align the diffraction grating feedback and coarse wavelength tuning.
 The custom and dynamic 3D printed cover box is required for stable operation. 
 
-Optical Isolator baseplate:
-- **Input Mirrors**: A pair of mirrors used for alignment of the beam.
-- **Cylindrical Lenses**: A pair of cylindrical lenses for proper collimation of the beam.
-- **Optical Isolator**: An isolator placed in the output path for optical isolation, preventing back-reflections into the ECDL.
+Optical Isolator baseplate (with part number):
+- Input Mirrors: A pair of mirrors used for alignment of the beam. (BB05-E02)
+- Cylindrical Lenses: A pair of cylindrical lenses for proper collimation of the beam. (LJ1821L1-A and LK1085L1-A)
+- Optical Isolator: An isolator placed in the output path for optical isolation, preventing back-reflections into the ECDL. (IO-3D-405-PBS)
 
 This design ensures that the laser beam is properly aligned, collimated, and isolated to maintain laser stability.
 
