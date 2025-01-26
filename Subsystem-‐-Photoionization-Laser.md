@@ -1,13 +1,12 @@
-## Photoionization Laser Subsystem:
-1. **Laser** ECDL
-1. **Periscope** (to lower laser to height of baseplates)
+## Photoionization Laser Subsystem(s):
+1. **ECDL + optical isolation** - OR - **Commercial Laser + Periscope**
 1. **Single Pass** for very fast switching and frequency control
 1. **Beam Pickoff** to monitor wavelength
 
-The photoionization laser system can be very simple  as the requirements for photoionization lasers are quite low. 
+The photoionization laser systems can be very simple as the requirements for the multiple photoionization lasers are quite low. 
 AOM modulation is not required if isotope specific photoionization is not needed or if another means of shuttering the laser light (including manual shuttering with index cards) is sufficient, assuming that the ion trap lifetime is many hours. 
-For a <sup>88</sup>Sr<sup>+</sup> trapped ion apparatus two subsystems are required for photoionization, one at 405 nm and one at 461 nm.
-At UMass Amherst an automatic shutter is used that is just a small motor controlled by TTL.
+Photoionization of <sup>88</sup>Sr requires subsystems at 405 nm and 461 nm.
+At UMass Amherst a custom automated shutter is used (small motor controlled by TTL).
 
 ![image](https://github.com/user-attachments/assets/31a40cea-9fa8-42eb-a671-a6b3d31e18bd)
 
