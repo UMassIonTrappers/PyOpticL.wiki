@@ -2,7 +2,11 @@
 1. **ECDL** (External Cavity Diode Laser).
 1. **Isolator Baseplate** for optical isolation.
 1. **Multiple Single Pass baseplates** for generating multiple Raman beams.
-1. **Beam Pickoff** for monitoring the frequency of the laser.
+   1. Raman 1 - Co-propagating with Raman 2 for single qubit gates
+   1. Raman 2 - Co-propagating with Raman 1 for single qubit gates
+   1. Raman 3 - Counter-propagating with Raman 1 and Raman 2 for two qubit gates
+1. **Fiber coupler** for monitoring wavelength on a wavemeter
+
 ![image](https://github.com/user-attachments/assets/9e6107f1-1550-4617-845a-162440e9b035)
 
 **Function**
