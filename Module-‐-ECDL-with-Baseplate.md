@@ -4,15 +4,15 @@
 # Extended Cavity Diode Laser
 Extended Cavity Diode Lasers (ECDL) use feedback from an external diffraction grating to form an external cavity, narrowing and controlling the laser wavelength by adjusting the relative diffraction angle back to the diode. 
 
-ECDL components:
-1. Laser diode.
-1. Collimation lens assembly
-1. Diffraction grating (Littrow angle parametrized in code)
-1. PZT for tuning the length of the external cavity (and angle) controlling the wavelength.
-1. mirror (for parallel output)
-1. TEC for temperature control
-1. 3D printed enclosure
-1. Brewster window to create 'air-tight' enclosure
+ECDL components (with part names we use):
+1. Laser diode. (made by TopGaN or Nichia)
+1. Collimation lens assembly (C610TMG-A lens f = 4mm, S05TM09 adapter, SM05L05 1/2inch lens tube, LMR05)
+1. Diffraction grating (Littrow angle parametrized in code, GH13-36U)
+1. PZT for tuning the length of the external cavity (and angle) controlling the wavelength. (PA4HKW)
+1. mirror (for parallel output, ME05S-P01)
+1. TEC for temperature control (TECH4 with Thorlabs TED200C temperature controller)
+1. 3D printed enclosure (check optomech.laser_box for detailed design)
+1. Brewster window to create 'air-tight' enclosure (BW2002 window and BW20M window mount)
 
 The Thorlabs **KM100PM** is used to align the diffraction grating feedback and coarse wavelength tuning.
 The custom and dynamic 3D printed cover box is required for stable operation. 
