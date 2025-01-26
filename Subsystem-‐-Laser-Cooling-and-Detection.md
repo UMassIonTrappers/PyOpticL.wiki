@@ -1,4 +1,4 @@
-## Laser Cooling and Detection Subsystem:
+**Laser Cooling and Detection Subsystem**
 1. **ECDL** - Extended Cavity Diode laser
 1. **Isolator** - Optical isolator and cylindrical lens pair
 1. **Telescope** - reduces laser beam waist
