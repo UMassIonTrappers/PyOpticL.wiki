@@ -1,13 +1,17 @@
-A **Double Pass AOM** (Acousto-Optic Modulator) modular design, referred to as **doublepass** here, is an optical device that utilizes the acousto-optic effect to modulate a laser beam twice. This is achieved by using a retroreflection mirror to send the modulated light back through the AOM for a second modulation. The angle shift introduced by the first pass is canceled, and the modulation frequency range is effectively doubled. This configuration is commonly used in Atomic, Molecular, and Optical (AMO) physics experiments.
+**Modular Double Pass AOM** (Acousto-Optic Modulator), (aka **doublepass**), uses an acousto-optical modulator to diffract a laser beam twice. This is achieved by using a retroreflection mirror to send the modulated light back through the AOM for a second modulation. The angle shift introduced by the first pass is canceled, and the modulation frequency range is effectively doubled. This configuration is commonly used in Atomic, Molecular, and Optical (AMO) physics experiments.
 
 The CAD design includes the following components:
-- A pair of input mirrors.
-- A half-wave plate combined with a polarizing beam splitter for power control.
-- A lens placed between the AOM and the retro mirror to control the beam diameter.
-- A quarter-wave plate to rotate the polarization of the light twice, allowing it to pass through the PBS.
-- An iris to block the zeroth-order light.
-- A retro mirror and a pair of output mirrors.
-- Fiber ports for both the input and output of the system (optional).
+1. Pair of input mirrors.
+1. Half-wave plate (to control power to plate)
+1. Polarizing Beam Splitter (PBS) cube 
+1. Acousto-Optical Modulator
+1. Lens (focal length from AOM)
+1. Quarter-wave plate to rotate the polarization of the light 1/4 once on each pass, allowing it to pass through the PBS.
+1. Iris to block zeroth-order light
+1. Retro-reflection mirror (focal length from lens, 2 focal lengths from AOM)
+1. Pair of output mirrors
+1. Fiber port output to system.
+
 <p align="center">
 <img src="https://github.com/user-attachments/assets/da429156-af38-42de-a8d9-111353d788fd" alt="doublepass_f50_real" width="55%" />
 </p>
