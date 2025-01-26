@@ -11,6 +11,8 @@ ECDL components:
 1. PZT for tuning the length of the external cavity (and angle) controlling the wavelength.
 1. mirror (for parallel output)
 1. TEC for temperature control
+1. 3D printed enclosure
+1. Brewster window to create 'air-tight' enclosure
 
 The Thorlabs **KM100PM** is used to align the diffraction grating feedback and coarse wavelength tuning.
 The custom and dynamic 3D printed cover box is required for stable operation. 
@@ -34,3 +36,7 @@ ECDL isolator baseplate
   <img src="https://github.com/user-attachments/assets/ce8df5a8-6592-4abd-b9a6-fdb6f2b36b08" alt="ECDL isolator plate" width="45%" />
 </p>
 
+Stability improvement with 'air-tight' cover using Brewster window:
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/c1b6585e-aa0d-474e-8374-31bba714daea" alt="ECDL air-tight stability" width="90%" />
+</p>
