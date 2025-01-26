@@ -1,11 +1,10 @@
-## Laser Cooling Subsystem:
-- **Laser** - Extended Cavity Diode laser
-- **Isolator** - Optical isolator and cylindrical lens pair
-- **Telescope** - reduces laser beam waist
-- **Rb SAS** - stabilizes the laser frequency using Saturation Absorption Spectroscopy
-- **Double Pass (focal length 50mm)** - modulates laser intensity and frequency
-- ** Pickoff for wavemeter ** 
-(shown in reverse order)
+## Laser Cooling and Detection Subsystem:
+1. **ECDL** - Extended Cavity Diode laser
+1. **Isolator** - Optical isolator and cylindrical lens pair
+1. **Telescope** - reduces laser beam waist
+1. **Rb SAS** - stabilizes the laser frequency using Saturation Absorption Spectroscopy
+1. **Double Pass (focal length 50mm)** - modulates laser intensity and frequency
+1. **Fiber coupler** - monitor wavelength with wavemeter 
 
 ![image](https://github.com/user-attachments/assets/9c5b24f4-8405-4923-9e79-1108acc526e0)
 
