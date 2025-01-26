@@ -7,7 +7,7 @@
    1. Raman 3 - Counter-propagating with Raman 1 and Raman 2 for two qubit gates
 1. **Fiber coupler** for monitoring wavelength on a wavemeter
 
-![image](https://github.com/user-attachments/assets/9e6107f1-1550-4617-845a-162440e9b035)
+![image](https://github.com/user-attachments/assets/007e08d6-16f4-4cd9-8cb5-545e2b10a10d)
 
 **Function**
 
