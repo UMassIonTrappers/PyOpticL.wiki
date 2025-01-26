@@ -2,20 +2,20 @@
 
 
 # Extended Cavity Diode Laser
-An **Extended Cavity Diode Laser** is a type of diode laser in which a laser diode is placed with a reflective optical diffraction grating. The diode itself and the grating form the optical cavity for coherent lasing.
+Extended Cavity Diode Lasers (ECDL) use feedback from an external diffraction grating to form an external cavity, narrowing and controlling the laser wavelength by adjusting the relative diffraction angle back to the diode. 
 
-In the FreeCAD design, we modeled the following components:
-- The laser diode.
-- Collimation lens parts.
-- A mirror.
-- A grating with a parametrized Littrow angle placement.
-- A Peltier device at the bottom for temperature control.
+ECDL components:
+1. Laser diode.
+1. Collimation lens assembly
+1. Diffraction grating (Littrow angle parametrized in code)
+1. PZT for tuning the length of the external cavity (and angle) controlling the wavelength.
+1. mirror (for parallel output)
+1. TEC for temperature control
 
-The tuning mechanism in space is ensured by a Thorlabs mount part **KM100PM**. The cover box also plays a critical role in laser stability, based on practical operating experience.
+The Thorlabs **KM100PM** is used to align the diffraction grating feedback and coarse wavelength tuning.
+The custom and dynamic 3D printed cover box is required for stable operation. 
 
-The isolator baseplate is designed to place an **isolator** after the **Extended Cavity Diode Laser (ECDL)**. It is responsible for aligning and reshaping the beam spot.
-
-**Design Features**:
+Optical Isolator baseplate:
 - **Input Mirrors**: A pair of mirrors used for alignment of the beam.
 - **Cylindrical Lenses**: A pair of cylindrical lenses for proper collimation of the beam.
 - **Optical Isolator**: An isolator placed in the output path for optical isolation, preventing back-reflections into the ECDL.
