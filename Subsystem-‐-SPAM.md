@@ -1,9 +1,10 @@
 ## **State Preparation and Measurement** (SPAM) subsystem: 
-- **ECDL Isolator Baseplate** for optical isolation.
-- **Two Double Pass F50s** for laser frequency modulation and laser frequency stabilization 
+- **ECDL and Isolator Baseplate** for laser source and optical isolation.
+- **Two Double Pass (F=50)** for laser frequency stabilization and laser modulation.
 - **Beam Pickoff** for monitoring the laser frequency.
+- **Cavity Reference NOT SHOWN** - cavity reference to stabilize the laser via PDH lock is not shown (see https://arxiv.org/abs/2402.16742 for more details).
 
-This subsystem is used to prepare and measure the Zeemann qubit states. In <sup>88</sup>Sr<sup>+</sup>, the system utilizes a **674 nm laser**.
+This subsystem is used to optically pump and measure the Zeeman qubit states for qubit state preparation and measurement(SPAM) via an ultranarrow optical clock transition to a metastable D state. For <sup>88</sup>Sr<sup>+</sup> trapped ions the transition is at **674 nm**.
 
 ![image](https://github.com/user-attachments/assets/39db2a59-d932-48b7-b68c-3c60af851a70)
 **Function**
