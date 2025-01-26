@@ -1,8 +1,8 @@
 ## Photoionization Laser Subsystem:
-- **Laser** ECDL
-- **Periscope** (to lower laser to height of baseplates)
-- **Single Pass** for very fast switching and frequency control
-- **Beam Pickoff** to monitor wavelength
+1. **Laser** ECDL
+1. **Periscope** (to lower laser to height of baseplates)
+1. **Single Pass** for very fast switching and frequency control
+1. **Beam Pickoff** to monitor wavelength
 
 The photoionization laser system can be very simple  as the requirements for photoionization lasers are quite low. 
 AOM modulation is not required if isotope specific photoionization is not needed or if another means of shuttering the laser light (including manual shuttering with index cards) is sufficient, assuming that the ion trap lifetime is many hours. 
