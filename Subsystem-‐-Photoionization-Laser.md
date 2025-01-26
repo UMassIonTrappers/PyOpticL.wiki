@@ -5,10 +5,12 @@
 
 The photoionization laser systems can be very simple as the requirements for the multiple photoionization lasers are quite low. 
 AOM modulation is not required if isotope specific photoionization is not needed or if another means of shuttering the laser light (including manual shuttering with index cards) is sufficient, assuming that the ion trap lifetime is many hours. 
-Photoionization of <sup>88</sup>Sr requires subsystems at 405 nm and 461 nm.
-At UMass Amherst a custom automated shutter is used (small motor controlled by TTL).
 
-![image](https://github.com/user-attachments/assets/6a789d40-39fc-4a27-ac01-69e44e35b66d)
+Photoionization of <sup>88</sup>Sr requires subsystems at 405 nm and 461 nm. At UMass Amherst a custom automated shutter is used (small motor controlled by TTL).
+
+
+![image](https://github.com/user-attachments/assets/34763922-f69d-43ec-9802-f69d26b3afd7)
+
 
 **Function**
 
