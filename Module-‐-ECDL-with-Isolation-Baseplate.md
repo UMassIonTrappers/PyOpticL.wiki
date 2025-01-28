@@ -48,6 +48,7 @@ You should be very careful handling the laser diode because it is ESD sensitive.
 Figure 6: KM100Pm mounted on the Al stack
 
 ![image](https://github.com/user-attachments/assets/ec8d8d08-6942-4e93-8dd5-36f3cc5b90e9) 
+
 Figure 7: (a) Side view with grating mount. (b) Top view with grating mount attached. 
 
 Before attaching the lens and laser diode mount to the main mount, we have to make sure the beam is collimated. The lens mount is screwed with the vertical leg of KM100PM.  Below is the figure with lens mount. 
@@ -57,7 +58,9 @@ Figure 8: (a) Side view with the lens mount. (b) Top view with the lens mount.
 Electrical Connections:
 1. You have to solder the PZT, TEC and Thermistor. The PZT will be connected to a PZT controller MDT693B. 
 2. The Thermistor and the TEC will be connected to Koheron temperature controller, CTL200-0. If you don’t have Koheron temperature controller, they can be connected to laser diode current controller LDC205C. 
+
 ![image](https://github.com/user-attachments/assets/588621b3-ae94-4e19-af97-ff378a95db6f)
+
 Figure 9: Koheron Temperature controller with a homemade cage. 
 
 3.The SR9A-DB9 cable will be connected to the current controller - LDC205C.
