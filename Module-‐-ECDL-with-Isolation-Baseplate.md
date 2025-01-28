@@ -17,7 +17,34 @@ ECDL components:
 The Thorlabs **KM100PM** is used to align the diffraction grating feedback, providing coarse wavelength tuning.
 The custom and dynamic 3D printed cover box is needed for stable operation. 
 
-Here is a step by step process to build the laser.
+Optical Isolator baseplate (with part number):
+- Input Mirrors: A pair of mirrors used for alignment of the beam. (BB05-E02)
+- Cylindrical Lenses: A pair of cylindrical lenses for proper collimation of the beam. (LJ1821L1-A and LK1085L1-A)
+- Optical Isolator: An isolator placed in the output path for optical isolation, preventing back-reflections into the ECDL. (IO-3D-405-PBS)
+
+This design ensures that the laser beam is properly aligned, collimated, and isolated to maintain laser stability.
+
+# Implementation
+3D printed version in use  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
+  <img src="https://github.com/user-attachments/assets/05b6e40f-4e1c-49e1-8b16-b2e5b1c689b1" alt="ECDL with a cover box read" width="45%" />
+</p>
+ECDL isolator baseplate
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7a1148ab-49c5-432b-a93e-67ead30a8be2" alt="ECDL isolator plate real" width="45%" />
+  <img src="https://github.com/user-attachments/assets/ce8df5a8-6592-4abd-b9a6-fdb6f2b36b08" alt="ECDL isolator plate" width="45%" />
+</p>
+
+Stability improvement with 'air-tight' cover using Brewster window:
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/c1b6585e-aa0d-474e-8374-31bba714daea" alt="ECDL air-tight stability" width="90%" />
+</p>
+
+
+***
+# Detailed Step-by-step Instructions to build the laser:
+
 1. We need 2 Al plates. Both are ¼ inches thick. The lower plate is 64mm by 64mm with no holes. The upper plate is 43mm by 43mm with 8-32 threading. A TEC (ThorLab parts number-TECH4) will be sandwiched between them. They are glued with thermally conductive adhesive. 
 ![image](https://github.com/user-attachments/assets/f8ffb683-312b-4683-afad-d6e423193ac9)
 Figure 1: a) Upper plate, lower plate and TEC. b) Plates and TEC stacked together.
@@ -28,18 +55,18 @@ On the grating mount, we will attach three components – PZT, Grating, and para
 Figure 2: a) 3D printed grating mount. (b) grating, mirror and PZT glued to the mount. 
 
 You must be careful maintaining the orientation of the grating and not to add any glue to the sides of the PZT.  Check Thorlabs instructions if you need. 
-Garting Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=9026.
+Garting Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=9026
 PZT Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=5030
 
-3. We use Km100PM as our main mount. From the KM100PM take the stage off. To check the thermal stability, we need to connect a thermistor – NTC 10K OHM to the mount using a thermally conductive adhesive (8329TFF). 
+3. We use Km100PM as our main mount. From the KM100PM take the stage off. To check the thermal stability, we need to epoxy a thermistor (NTC 10K OHM) to the mount using a thermally conductive adhesive (8329TFF). 
 ![image](https://github.com/user-attachments/assets/f044bff9-4559-488a-bad5-e5ae5a9eb57f) 
 Figure 3: (a) KM100PM mount with stage. (b) KM100PM without the stage. (c) The mount with thermistor glued. 
 
-4. Next, we combine our mount for housing the lens that will help to collimate the laser diode. We are using Lens mount - SMR05, Lens tube – SM05L05, Lens adapter - S05TM09, Lens - C610TMD-B. The figure below shows how to combine them. 
+4. Next, we combine our mount for housing the lens that will help to collimate the laser diode. We are using lens mount - SMR05, Lens tube – SM05L05, Lens adapter - S05TM09, Lens - C610TMD-B. The figure below shows how to combine them. 
 ![image](https://github.com/user-attachments/assets/ffbdd53f-d35d-4397-a683-ccf1e2d300b5) 
 Figure 4: (a) Parts for lens. (b) Combination of SM05L05, S05TM09, C610TMD-B. (c) Combined with the lens mount SMR05. 
 
-5. In this part, we will mount the laser diode. We use laser diode adapter S05LM56 for housing the laser diode. Then, an ESD protection and stress relief cable will be connected with the laser diode. In our case, we are using a HL6750MG-A laser diode with type A and a SR9A-DB9 cable. 
+5. In this part, we will mount the laser diode. We use laser diode adapter S05LM56 for housing the laser diode. Then, an ESD protection and stress relief cable will be connected with the laser diode. In our case, we are using a laser diode with type "A" so we'll use a SR9A-DB9 cable from Thorlabs. 
 You should be very careful handling the laser diode because it is ESD sensitive.
 
 6. Now, we need to combine all the bits together. First, attach the KM100PM mount on the Al plate stack (Figure 6). Then attach the grating mount (Figure 7). 
@@ -66,28 +93,8 @@ Figure 9: Koheron Temperature controller with a homemade cage.
 
 3. The SR9A-DB9 cable will be connected to the current controller - LDC205C.
 
-Congratulation!! You just build a laser. 
+Congratulations!! You just built a laser.
 
-Optical Isolator baseplate (with part number):
-- Input Mirrors: A pair of mirrors used for alignment of the beam. (BB05-E02)
-- Cylindrical Lenses: A pair of cylindrical lenses for proper collimation of the beam. (LJ1821L1-A and LK1085L1-A)
-- Optical Isolator: An isolator placed in the output path for optical isolation, preventing back-reflections into the ECDL. (IO-3D-405-PBS)
+Please always wear proper eye safety goggles at all times when working with laser diodes. It is recommended you complete a laser safety course before attempting any work with a laser. 
 
-This design ensures that the laser beam is properly aligned, collimated, and isolated to maintain laser stability.
-
-# Implementation
-3D printed version in use  
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
-  <img src="https://github.com/user-attachments/assets/05b6e40f-4e1c-49e1-8b16-b2e5b1c689b1" alt="ECDL with a cover box read" width="45%" />
-</p>
-ECDL isolator baseplate
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7a1148ab-49c5-432b-a93e-67ead30a8be2" alt="ECDL isolator plate real" width="45%" />
-  <img src="https://github.com/user-attachments/assets/ce8df5a8-6592-4abd-b9a6-fdb6f2b36b08" alt="ECDL isolator plate" width="45%" />
-</p>
-
-Stability improvement with 'air-tight' cover using Brewster window:
-<p align="center">
- <img src="https://github.com/user-attachments/assets/c1b6585e-aa0d-474e-8374-31bba714daea" alt="ECDL air-tight stability" width="90%" />
-</p>
+Additionally, please contact us if you have any questions, as we will update this tutorial based on your feedback. 
