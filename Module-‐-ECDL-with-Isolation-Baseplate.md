@@ -45,6 +45,7 @@ You should be very careful handling the laser diode because it is ESD sensitive.
 6. Now, we need to combine all the bits together. First, attach the KM100PM mount on the Al plate stack (Figure 6). Then attach the grating mount (Figure 7). 
 
 ![image](https://github.com/user-attachments/assets/017c69ac-59b0-4bb2-aac2-c37c1a55570c) 
+
 Figure 6: KM100Pm mounted on the Al stack
 
 ![image](https://github.com/user-attachments/assets/ec8d8d08-6942-4e93-8dd5-36f3cc5b90e9) 
@@ -63,7 +64,7 @@ Electrical Connections:
 
 Figure 9: Koheron Temperature controller with a homemade cage. 
 
-3.The SR9A-DB9 cable will be connected to the current controller - LDC205C.
+3. The SR9A-DB9 cable will be connected to the current controller - LDC205C.
 
 
 Optical Isolator baseplate (with part number):
