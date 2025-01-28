@@ -42,9 +42,11 @@ Figure 4: (a) Parts for lens. (b) Combination of SM05L05, S05TM09, C610TMD-B. (c
 5. In this part, we will mount the laser diode. We use laser diode adapter S05LM56 for housing the laser diode. Then, an ESD protection and stress relief cable will be connected with the laser diode. In our case, we are using a HL6750MG-A laser diode with type A and a SR9A-DB9 cable. 
 You should be very careful handling the laser diode because it is ESD sensitive.
 
-6.Now, we need to combine all the bits together. First, attach the KM100PM mount on the Al plate stack (Figure 6). Then attach the grating mount (Figure 7). 
+6. Now, we need to combine all the bits together. First, attach the KM100PM mount on the Al plate stack (Figure 6). Then attach the grating mount (Figure 7). 
+
 ![image](https://github.com/user-attachments/assets/017c69ac-59b0-4bb2-aac2-c37c1a55570c) 
 Figure 6: KM100Pm mounted on the Al stack
+
 ![image](https://github.com/user-attachments/assets/ec8d8d08-6942-4e93-8dd5-36f3cc5b90e9) 
 Figure 7: (a) Side view with grating mount. (b) Top view with grating mount attached. 
 
