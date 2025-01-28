@@ -66,6 +66,7 @@ Figure 9: Koheron Temperature controller with a homemade cage.
 
 3. The SR9A-DB9 cable will be connected to the current controller - LDC205C.
 
+Congratulation!! You just build a laser. 
 
 Optical Isolator baseplate (with part number):
 - Input Mirrors: A pair of mirrors used for alignment of the beam. (BB05-E02)
