@@ -7,7 +7,7 @@
 **The general format for a baseplate script is as follows:**
 
 ```
-from PyOptic import layout, optomech
+from PyOpticL import layout, optomech
 
 # define baseplate constants, calculate parameters, etc.
 
