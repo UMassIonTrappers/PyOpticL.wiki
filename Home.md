@@ -111,7 +111,7 @@ The declaration is quite verbose, layout.turn['down-right'] will place a mirror 
 **Now that we have our script, we're ready to run it in FreeCAD!**  
 To recap, we should now have something like this:
 ```
-from PyOptic import layout, optomech
+from PyOpticL import layout, optomech
 
 # baseplate constants
 base_dx = 4*layout.inch
