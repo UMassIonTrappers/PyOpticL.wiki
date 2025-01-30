@@ -18,3 +18,8 @@ The CAD design for **singlepass** includes the following components:
   <img src="https://github.com/user-attachments/assets/5e2617d4-ab91-4827-8d36-b17e2d2d6f79" alt="Single pass real" width="45%" />
 </p>
 
+# Files and drawings
+
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Singlepass_Baseplate/Singlepass_Baseplate.step
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Singlepass_Baseplate/drawing/Singlepass_Baseplate_topview.pdf
+<img src="https://github.com/user-attachments/assets/526d5284-024d-4530-ba37-1d70265c0f7b" alt="Single pass real" width="50%" />
