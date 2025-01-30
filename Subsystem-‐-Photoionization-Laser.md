@@ -11,6 +11,7 @@ Photoionization of <sup>88</sup>Sr requires subsystems at 405 nm and 461 nm. At 
 
 ![image](https://github.com/user-attachments/assets/34763922-f69d-43ec-9802-f69d26b3afd7)
 
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Subsystem/Photoionization_subsystem.py
 
 **Function**
 
