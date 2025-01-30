@@ -4,7 +4,7 @@
 # Extended Cavity Diode Laser
 Extended Cavity Diode Lasers (ECDL) use feedback from an external diffraction grating to form an external cavity, narrowing and controlling the laser wavelength by adjusting the relative diffraction angle back to the diode. 
 
-ECDL components:
+### ECDL components:
 1. Laser diode (TopGaN, Nichia, etc. )
 1. Collimation lens assembly (C610TMG-A lens f = 4mm, S05TM09 adapter, SM05L05 1/2inch lens tube, LMR05)
 1. Diffraction grating (GH13-36U) with parametrized Littrow angle
@@ -14,26 +14,22 @@ ECDL components:
 1. 3D printed enclosure (see optomech.laser_box for detailed design)
 1. Brewster window to create 'air-tight' enclosure (BW2002 window and BW20M window mount)
 
-Option components:
+### Option components:
 1. Spanner wrench to adjust the collimation of the laser. 
 2. 5/64 Ball driver to adjust the feedback of the laser. 
 
-{| class="wikitable"
-|+ Bolts Needed
-|-
-! Function !! Bolt Size
-|-
-| Connecting grating mount to KM100PM || 3/32"
-|-
-| KM100PM to the Upper Al Plate || 8/32"
-|-
-| Lower Al plate to Optical Table || 1/4"
-|}
+### Bolt Needed
+| Function     | Bolt Size     | 
+|--------------|--------------|
+| Connecting grating mount to KM100PM  | 3/32" | 
+| KM100PM to the Upper Al Plate | 8/32" | 
+| Lower Al plate to Optical Table | 1/4" |
+
 
 The Thorlabs **KM100PM** is used to align the diffraction grating feedback, providing coarse wavelength tuning.
 The custom and dynamic 3D printed cover box is needed for stable operation. 
 
-Optical Isolator baseplate (with part number):
+### Optical Isolator baseplate (with part number):
 - Input Mirrors: A pair of mirrors used for alignment of the beam. (BB05-E02)
 - Cylindrical Lenses: A pair of cylindrical lenses for proper collimation of the beam. (LJ1821L1-A and LK1085L1-A)
 - Optical Isolator: An isolator placed in the output path for optical isolation, preventing back-reflections into the ECDL. (IO-3D-405-PBS)
