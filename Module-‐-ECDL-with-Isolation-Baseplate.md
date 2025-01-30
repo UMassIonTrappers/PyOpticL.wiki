@@ -14,6 +14,22 @@ ECDL components:
 1. 3D printed enclosure (see optomech.laser_box for detailed design)
 1. Brewster window to create 'air-tight' enclosure (BW2002 window and BW20M window mount)
 
+Option components:
+1. Spanner wrench to adjust the collimation of the laser. 
+2. 5/64 Ball driver to adjust the feedback of the laser. 
+
+{| class="wikitable"
+|+ Bolts Needed
+|-
+! Function !! Bolt Size
+|-
+| Connecting grating mount to KM100PM || 3/32"
+|-
+| KM100PM to the Upper Al Plate || 8/32"
+|-
+| Lower Al plate to Optical Table || 1/4"
+|}
+
 The Thorlabs **KM100PM** is used to align the diffraction grating feedback, providing coarse wavelength tuning.
 The custom and dynamic 3D printed cover box is needed for stable operation. 
 
