@@ -21,7 +21,7 @@ Option components:
 {| class="wikitable"
 |+ Bolts Needed
 |-
-! Function || Bolt Size
+! Function !! Bolt Size
 |-
 | Connecting grating mount to KM100PM || 3/32"
 |-
@@ -71,7 +71,7 @@ On the grating mount, we will attach three components – PZT, Grating, and para
 Figure 2: a) 3D printed grating mount. (b) grating, mirror and PZT glued to the mount. 
 
 You must be careful maintaining the orientation of the grating and not to add any glue to the sides of the PZT.  Check Thorlabs instructions if you need. 
-Garting Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=9026
+Grating Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=9026
 PZT Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=5030
 
 3. We use Km100PM as our main mount. From the KM100PM take the stage off. To check the thermal stability, we need to epoxy a thermistor (NTC 10K OHM) to the mount using a thermally conductive adhesive (8329TFF). 
