@@ -29,3 +29,9 @@ The entire SAS setup is built using PyOpticL in a 1/2 mounted optics standard. T
 **Modular Saturated Absorption Spectroscopy Baseplates compiled at different scales**
 ![image](https://github.com/user-attachments/assets/5340ac9b-0a6f-4758-803f-e5a5f15b18a3)
 
+# Files and Drawings
+
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/Saturation_Absorption_Spetroscopy.step
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/drawing/Saturation_Absorption_Spetroscopy_topview.pdf
+
+<img src="https://github.com/user-attachments/assets/bdbc0813-8cec-49aa-8661-d742cda1f36b" alt="Rb SAS drawing" width="50%" />
