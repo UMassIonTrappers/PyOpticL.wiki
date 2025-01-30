@@ -179,7 +179,7 @@ Now select your script in the list and hit "Execute"!
 Once you've run your script once it will then also appear in the "Macro" > "Recent macros" drop down list  
 Or you can re-run your last macro with Ctrl-Shift-1
 
-**Congratulations! You're ready to start making your own layouts in PyOptic, so get making!**
+**Congratulations! You're ready to start making your own layouts in PyOpticL, so get making!**
 
 
 ## Workbench Functions:
@@ -238,7 +238,7 @@ In general, this means with the normal of the optic facing you and the post moun
 This facing needs to be exact, so once you've got it close you should click the appropriate face on the FreeCAD camera orientation cube to align perfectly to that face:  
 <img width="100" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/72b766ba-cf0b-4bd1-a1fb-782b6f479d71">  
 
-Once this is all done you can go to the PyOptic toolbar and run the "Get Orientation" function:  
+Once this is all done you can go to the PyOpticL toolbar and run the "Get Orientation" function:  
 <img width="191" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/7d8125ad-1fec-47c6-a68b-d80c2eb2f07f">
 <img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/fb5acc6a-cd2a-4907-a28b-4c5574e0e486">  
 
@@ -250,7 +250,7 @@ By enabling the origin crossing in View > Toggle axis cross, you can check if th
 
 You should also notice an output like this in the FreeCAD console:  
 ```_import_stl("POLARIS-K05S1-Step.stl", (90, 0, -90), (-4.514, 0.254, -0.254))"```   
-This is the command you'll use when adding this model into a PyOptic component.  
+This is the command you'll use when adding this model into a PyOpticL component.  
 For convenience, the STL for the model is automatically exported to the library when the orientation function is run.  
 Note that for something like mirrors there may need to be an additional offset based on the mirror thickness which should be handled in your component function.  
 
@@ -267,13 +267,13 @@ Instead, we can select the two lines on the bottom which perfectly frame this ho
 <img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/e5775dc5-20c2-43e7-90c4-f3b18eed9dcd">  
 This selection will give us the half-way point between the centers of the two lines, which also corresponds to the mount location.  
 
-You can then run the "Get Position" function in the PyOptic toolbar:  
+You can then run the "Get Position" function in the PyOpticL toolbar:  
 <img width="400" alt="Untitled picture" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c91c39c1-cbbd-4faf-9c0b-3202372bc615">  
 
 You should see an output in the console like this:  
 ```(-8.017, 0, -12.7)```  
 This represents the x, y, and z offset between the mount hole and the center we defined earlier.  
-So this translation can be used directly in the drilling positions for the part in PyOptic.  
+So this translation can be used directly in the drilling positions for the part in PyOpticL.  
 
 This process can be repeated for the two alignment pins.  
 However, the left pin gives us a good example of how we can define the same position using different selections:  
@@ -282,7 +282,7 @@ However, the left pin gives us a good example of how we can define the same posi
 These two selections both output the same center point of the pin slot.  
 
 
-**Congratulations! You can now import new models into PyOptic. Check out the [optomech library](https://github.com/UMassIonTrappers/PyOptic/blob/main/PyOptic/optomech.py) for examples on how to create full PyOptic components.**
+**Congratulations! You can now import new models into PyOpticL. Check out the [optomech library](https://github.com/UMassIonTrappers/PyOptic/blob/main/PyOptic/optomech.py) for examples on how to create full PyOpticL components.**
 
 ## Video Guide for Importing and Drawing
 **Importing Demo**
