@@ -8,6 +8,8 @@
 
 ![image](https://github.com/user-attachments/assets/dc8160a5-611e-435b-b4a2-1aa3252fd33f)
 
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Subsystem/laser_cooling_subsystem.py
+
 **Function**
 ```python
 def laser_cooling_subsystem(x=0, y=0, angle=0, thumbscrews=True, littrow_angle = littrow_angle):
