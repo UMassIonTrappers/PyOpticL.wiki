@@ -21,7 +21,7 @@ Option components:
 {| class="wikitable"
 |+ Bolts Needed
 |-
-! Function !! Bolt Size
+! Function || Bolt Size
 |-
 | Connecting grating mount to KM100PM || 3/32"
 |-
