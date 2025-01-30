@@ -7,3 +7,6 @@ The **Periscope** is used to adjust the height of the optical system. It becomes
 <img src="https://github.com/user-attachments/assets/5ca91dee-7ff7-4301-8c95-77f84a061c04" alt="Telescope / Periscope real" width="35%" />
 </p>
 
+# Files and Drawings
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Periscope/Periscope.step
+![image](https://github.com/user-attachments/assets/3d1bd911-bbc4-4986-844d-b2e17308c8a8)
