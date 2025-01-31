@@ -30,18 +30,21 @@ The CAD design includes the following components:
 
 
 ## 50mm focal length
-[Doublepass_f50_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/drawing_f50/Doublepass_f50_topview.pdf)
+* [Doublepass_f50_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/drawing_f50/Doublepass_f50_topview.pdf)
 
-[Doublepass_f50.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f50.step)
+* [Doublepass_f50.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f50.stl)
+
+* [Doublepass_f50.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f50.step)
 
 <img src="https://github.com/user-attachments/assets/1675a950-a1d9-447c-986e-cadd65448385" alt="doublepass_f50_drawing" width="50%" />
 
 ## 100mm focal length
-[Doublepass_f100_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/drawing_f100/Doublepass_f100_topview.pdf)
+* [Doublepass_f100_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/drawing_f100/Doublepass_f100_topview.pdf)
 
-[Doublepass_f100.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f100.step)
+* [Doublepass_f100.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f100.stl)
+
+* [Doublepass_f100.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f100.step)
 
 <img src="https://github.com/user-attachments/assets/000ca010-1938-455d-a431-3024eef88f75" alt="doublepass_f100_drawing" width="50%" />
-
 
 
