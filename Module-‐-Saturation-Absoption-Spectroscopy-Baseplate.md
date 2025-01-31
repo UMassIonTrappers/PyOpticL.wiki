@@ -33,6 +33,12 @@ The entire SAS setup is built using PyOpticL in a 1/2 mounted optics standard. T
 
 [Saturation_Absorption_Spetroscopy.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/Saturation_Absorption_Spetroscopy.step)
 
+The Rb cell holder consist of two part. They can be attached via 8/32 bolts. We use the SIRAYA Tech Professional UV Resin: Sculpt for printing the holder.
+
+[Rb cell holder top](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/rb_cell_holder_base.stl)
+
+[Rb cell holder bottom](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/rb_cell_holder_top.stl)
+
 [Saturation_Absorption_Spetroscopy_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/drawing/Saturation_Absorption_Spetroscopy_topview.pdf)
 
 <img src="https://github.com/user-attachments/assets/bdbc0813-8cec-49aa-8661-d742cda1f36b" alt="Rb SAS drawing" width="50%" />
