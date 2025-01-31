@@ -38,11 +38,13 @@ This design ensures that the laser beam is properly aligned, collimated, and iso
 
 # Implementation
 The pictures are showing a grating design for 422nm laser. The stl and step file for the grating
-Design/Module/3DModel/ECDL/Grating_for_422nm.stl
-Design/Module/3DModel/ECDL/Grating_for_422nm.step
+
+[Grating for 422nm stl file](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.stl)
+
+[Grating for 422nm step file](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.step)
+
 3D printed version in use
-stl file for the enclosure
-Design/Module/3DModel/ECDL/Cover_for _ECDL.stl
+[stl file for the enclosure](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Cover_for_ECDL.stl)
    
 <p align="center">
   <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
