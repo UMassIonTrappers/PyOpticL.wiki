@@ -37,7 +37,13 @@ The custom and dynamic 3D printed cover box is needed for stable operation.
 This design ensures that the laser beam is properly aligned, collimated, and isolated to maintain laser stability.
 
 # Implementation
-3D printed version in use  
+The pictures are showing a grating design for 422nm laser. The stl and step file for the grating
+Design/Module/3DModel/ECDL/Grating_for_422nm.stl
+Design/Module/3DModel/ECDL/Grating_for_422nm.step
+3D printed version in use
+stl file for the enclosure
+Design/Module/3DModel/ECDL/Cover_for _ECDL.stl
+   
 <p align="center">
   <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
   <img src="https://github.com/user-attachments/assets/05b6e40f-4e1c-49e1-8b16-b2e5b1c689b1" alt="ECDL with a cover box read" width="45%" />
