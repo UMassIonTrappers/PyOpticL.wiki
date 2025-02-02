@@ -6,7 +6,7 @@
 
 **The general format for a baseplate script is as follows:**
 
-```
+```python
 from PyOpticL import layout, optomech
 
 # define baseplate constants, calculate parameters, etc.
@@ -25,7 +25,7 @@ if __name__ == "__main__":
 
 **The first thing to do is define our baseplate parameters and other constants**  
 For most files, this will look something like this:
-```
+```python
 # baseplate sizing
 base_dx = 4*layout.inch
 base_dy = 4*layout.inch
@@ -42,7 +42,7 @@ The footprint of a given baseplate is defined by the **dx** and **dy** parameter
 
 **Next we can start building our layout**  
 Everything we add to our layout should be defined inside of a function so it can be imported into other files.
-```
+```python
 def example_baseplate(x=0, y=0, angle=0):
 
     # define and place baseplate object
@@ -53,7 +53,7 @@ It's important to save the baseplate instance here as it will be used to place a
 
 Now we can begin placing beams and components  
 First we'll place a beam and an input fiberport:
-```
+```python
     # add beam
     beam = baseplate.add_beam_path(x=gap, y=input_y, angle=layout.cardinal['right'])
 
@@ -69,7 +69,7 @@ All available object classes can be found under the [Optomech section of the doc
 How you define the position of the part can vary.  
 Both the beam and input fiberport are placed using an x, y coordinate and angle.  
 The rest of the parts will be defined along the beam instead:
-```
+```python
     # add splitter component along beam, 40 mm from beam input
     baseplate.place_element_along_beam("Beam Splitter Cube", optomech.cube_splitter, beam,
                                        beam_index=0b1, distance=40, angle=layout.cardinal['right'],
@@ -110,7 +110,7 @@ The declaration is quite verbose, layout.turn['down-right'] will place a mirror 
 
 **Now that we have our script, we're ready to run it in FreeCAD!**  
 To recap, we should now have something like this:
-```
+```python
 from PyOpticL import layout, optomech
 
 # baseplate constants
