@@ -5,20 +5,20 @@
 Extended Cavity Diode Lasers (ECDL) use feedback from an external diffraction grating to form an external cavity, narrowing and controlling the laser wavelength by adjusting the relative diffraction angle back to the diode. 
 
 ### ECDL components:
-1. Laser diode (TopGaN, Nichia, etc. )
+1. Laser diode (Nichia, TopGaN etc.)
 1. Collimation lens assembly (C610TMG-A lens f = 4mm, S05TM09 adapter, SM05L05 1/2inch lens tube, LMR05)
 1. Diffraction grating (GH13-36U) with parametrized Littrow angle
 1. PZT (PA4HKW) for tuning the length of the external cavity (and angle) controlling the wavelength
 1. Mirror (ME05S-P01) for parallel output 
 1. TEC for temperature control (TECH4 with Thorlabs TED200C temperature controller)
 1. 3D printed enclosure (see optomech.laser_box for detailed design)
-1. Brewster window to create 'air-tight' enclosure (BW2002 window and BW20M window mount)
+1. Brewster window to create nearly 'air-tight' enclosure (BW2002 window and BW20M window mount)
 
-### Option components:
-1. Spanner wrench to adjust the collimation of the laser. 
-2. 5/64 Ball driver to adjust the feedback of the laser. 
+#### Tools needed:
+1. Spanner wrenches to adjust the collimation of the laser. 
+2. 5/64 ball driver to adjust the feedback of the laser. 
 
-### Bolt Needed
+#### Bolts Needed:
 | Function     | Bolt Size     | 
 |--------------|--------------|
 | Connecting grating mount to KM100PM  | 3/32" | 
@@ -37,14 +37,25 @@ The custom and dynamic 3D printed cover box is needed for stable operation.
 This design ensures that the laser beam is properly aligned, collimated, and isolated to maintain laser stability.
 
 # Implementation
-The pictures are showing a grating design for 422nm laser. The stl and step file for the grating
+The grating mount angle can be customized for any wavelength depending on the diffraction grating. We use 420nm laser diodes and a GH13-36U diffraction grating (3600 lines / mm) for feedback. 
 
-[Grating for 422nm stl file](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.stl)
+```
+# Littrow angle calculation
+wavelength = 422e-6   #wavelength in mm (not meters!)
+grating_pitch_d = 1/3600   # Lines per mm (part = GH13-36U)
+littrow_angle = np.arcsin(wavelength/(2*grating_pitch_d))*180/np.pi
+```
 
-[Grating for 422nm step file](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.step)
+The stl and step files for this grating mount are here:
 
-3D printed version in use
-[stl file for the enclosure](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Cover_for_ECDL.stl)
+* [Grating mount for 422nm.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.stl)
+
+* [Grating mount for 422nm.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.step)
+
+### Laser enclosure
+We also enclose the laser within a 3D printed box for isolation from the environment, reducing thermal and acoustic noise. The box is designed to accept a Brewster window mount (BW20M) directly to the front to make it nearly air-tight. 
+
+* [Cover_for_ECDL.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Cover_for_ECDL.stl)
    
 <p align="center">
   <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
