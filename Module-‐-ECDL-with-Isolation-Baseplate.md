@@ -1,11 +1,15 @@
 ![image](https://github.com/user-attachments/assets/e32fcc74-2284-4642-9b2f-93eaa7f31c96)
 
-
 # Extended Cavity Diode Laser
+
 Extended Cavity Diode Lasers (ECDL) use feedback from an external diffraction grating to form an external cavity, narrowing and controlling the laser wavelength by adjusting the relative diffraction angle back to the diode. 
 
-## Warning : 
-_Lasers can be dangerous if you do not wear proper eye protection or have no laser safety training. Building a laser is especially dangerous given the temptation to 'look' at the diode as you're testing it. Do not attempt to build a laser unless you have completed a laser safety course and have the proper eye protection._
+<img align="left" src="https://github.com/user-attachments/assets/2286ad3e-c4f0-42cf-8ab1-4dcef4d76acf" alt="laser safety warning" width=100>
+
+Warning : 
+_Lasers can be dangerous if you do not wear proper eye protection or have no laser safety training. Building a laser is especially dangerous given the temptation to 'look' at the diode as you're testing it. Do not attempt to build a laser unless you have completed a laser safety course and have the proper eye protection._ (https://en.wikipedia.org/wiki/Laser_safety)
+
+ 
 
 ### ECDL components:
 1. Laser diode (Nichia, TopGaN etc.)
