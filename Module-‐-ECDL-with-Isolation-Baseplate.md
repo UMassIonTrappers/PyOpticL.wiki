@@ -20,6 +20,7 @@ _Lasers can be dangerous if you do not wear proper eye protection or have no las
 1. TEC for temperature control (TECH4 with Thorlabs TED200C temperature controller)
 1. 3D printed enclosure (see optomech.laser_box for detailed design)
 1. Brewster window to create nearly 'air-tight' enclosure (BW2002 window and BW20M window mount)
+1. Laser safety glasses (https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=762) 
 
 #### Tools needed:
 1. Spanner wrenches to adjust the collimation of the laser. 
