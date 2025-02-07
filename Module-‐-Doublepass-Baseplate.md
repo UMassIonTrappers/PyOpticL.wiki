@@ -21,9 +21,11 @@ The CAD design includes the following components:
 - The quarter-wave plate should be placed between the retro mirror and the lens to minimize reflections from the lens surface, which could cause unwanted light leakage when the beam needs to be turned off.
 - The iris should be carefully positioned to completely block the zeroth-order light, ensuring that only diffracted light is transmitted.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4db755da-78c1-4075-a13f-e4dd1079dff7" alt="doublepass_f50_real" width="35%" />
-  <img src="https://github.com/user-attachments/assets/5d332f5a-defc-4eb4-8ca6-a720dad9cfe6" alt="doublepass_f50_f100" width="55%" />
+  <img src="https://github.com/user-attachments/assets/757cac1f-a153-4f19-8167-e627c591e1ea" alt="doublepass_f50_real" width="45%" />
+  <img src="https://github.com/user-attachments/assets/5d332f5a-defc-4eb4-8ca6-a720dad9cfe6" alt="doublepass_f50_f100" width="45%" />
 </p>
+
+
 
 # Files and Drawings
 [modular_doublepass.py](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/modular_doublepass.py)
