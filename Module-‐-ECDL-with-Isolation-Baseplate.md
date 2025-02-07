@@ -83,7 +83,9 @@ Stability improvement with 'air-tight' cover using Brewster window:
 
 ***
 # Detailed Step-by-step Instructions to build the laser:
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/774b2ccd-8e17-4703-a62d-292a7d8ad4c8" width="500"/>
+</p>
 1. To allow temperature feedback for the laser we'll use two aluminum plates, both ¼ inches thick. The lower plate will thermally sink to the optical table and is 64mm by 64mm with no holes. The upper plate holds the laser is 43mm by 43mm with 8-32 threading. A TEC (ThorLab parts number-TECH4) will be sandwiched between them, attached with thermally conductive epoxy. 
 
 <p align="center">
@@ -168,9 +170,6 @@ Figure 9: Koheron Temperature controller with a homemade cage.
 3. The SR9A-DB9 cable will be connected to the current controller - LDC205C.
 
 Congratulations!! You just built a laser.
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/774b2ccd-8e17-4703-a62d-292a7d8ad4c8" width="500"/>
-</p>
 
 Please always wear proper eye safety goggles at all times when working with laser diodes. It is recommended you complete a laser safety course before attempting any work with a laser. 
 
