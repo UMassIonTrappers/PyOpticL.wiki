@@ -1,9 +1,13 @@
-<center>
-<img src="https://github.com/user-attachments/assets/7c2cce13-0f57-470e-ae24-4ccb738925fd" alt="Cover Box" width="50%">
-</center>
 
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7c2cce13-0f57-470e-ae24-4ccb738925fd" alt="Cover Box" width="40%">
+</p>
+<p align="center">
 Figure: Single pass with cover box. 
+</p>
+
+
+
 
 A cover box can prevent acoustic noise, clean environment for the optical components. We can add cover box to any baseplate we want by adding the cover box function: 
 baseplate.add_cover(dz=50) 
