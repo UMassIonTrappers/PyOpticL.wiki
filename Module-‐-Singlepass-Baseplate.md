@@ -14,8 +14,8 @@ The CAD design for **singlepass** includes the following components:
 - An iris with a slot, allowing the user to select the output light order.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/87c3514b-c56f-4422-8923-ac2075cf0b6f" alt="Single pass" width="45%" />
-  <img src="https://github.com/user-attachments/assets/5e2617d4-ab91-4827-8d36-b17e2d2d6f79" alt="Single pass real" width="45%" />
+  <img src="https://github.com/user-attachments/assets/1441f718-06c6-4840-b21d-59628764f5ba" alt="Single pass real" width="45%" />
+  <img src="https://github.com/user-attachments/assets/5e2617d4-ab91-4827-8d36-b17e2d2d6f79" alt="Single pass " width="45%" />
 </p>
 
 # Files and drawings
