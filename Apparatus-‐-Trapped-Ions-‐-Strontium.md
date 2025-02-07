@@ -1,12 +1,12 @@
-
-
 ## Apparatus - Trapped Ions - Strontium:
 
 1. Laser cooling subsystem (422 nm laser)
 1. Photo-ionization subsystem ( 405 nm laser)
 1. Photo-ionization subsystem ( 461 nm laser)
+1. Repump subsystem D5/2 ( 1033 nm )
+1. Repump subsystem D3/2 ( 1092 nm )
 1. Qubit State preparation and Measurement (SPAM) ( 674 nm laser)
-1. Zeeman Qubit (Raman Laser 420 nm)
+1. Zeeman Qubit (Raman Laser 422 nm)
 
 https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Sr88_apparatus.py
 
