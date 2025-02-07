@@ -66,13 +66,13 @@ We also enclose the laser within a 3D printed box for isolation from the environ
 * [Cover_for_ECDL.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Cover_for_ECDL.stl)
    
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box" width="45%" />
-  <img src="https://github.com/user-attachments/assets/05b6e40f-4e1c-49e1-8b16-b2e5b1c689b1" alt="ECDL with a cover box read" width="45%" />
+  <img src="https://github.com/user-attachments/assets/abcb3df2-cd27-46fd-a574-86100ee4ea1f" alt="ECDL with a cover box real" width="45%" />
+  <img src="https://github.com/user-attachments/assets/607cfc06-ca3c-44e0-8c8b-bb8ccd6af363" alt="ECDL with a cover box " width="45%" />
 </p>
 ECDL isolator baseplate
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7a1148ab-49c5-432b-a93e-67ead30a8be2" alt="ECDL isolator plate real" width="45%" />
-  <img src="https://github.com/user-attachments/assets/ce8df5a8-6592-4abd-b9a6-fdb6f2b36b08" alt="ECDL isolator plate" width="45%" />
+  <img src="https://github.com/user-attachments/assets/b6cdd8b2-9817-40d9-af89-750d6e101458" alt="ECDL isolator plate real" width="45%" />
+  <img src="https://github.com/user-attachments/assets/647a821a-652d-46bc-bba2-e0e99d7f5e54" alt="ECDL isolator plate" width="45%" />
 </p>
 
 Stability improvement with 'air-tight' cover using Brewster window:
@@ -86,13 +86,19 @@ Stability improvement with 'air-tight' cover using Brewster window:
 
 1. To allow temperature feedback for the laser we'll use two aluminum plates, both ¼ inches thick. The lower plate will thermally sink to the optical table and is 64mm by 64mm with no holes. The upper plate holds the laser is 43mm by 43mm with 8-32 threading. A TEC (ThorLab parts number-TECH4) will be sandwiched between them, attached with thermally conductive epoxy. 
 
-![image](https://github.com/user-attachments/assets/f8ffb683-312b-4683-afad-d6e423193ac9)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f8ffb683-312b-4683-afad-d6e423193ac9" width="500"/>
+</p>
+
 
 Figure 1: a) Upper plate, lower plate and TEC. b) Plates and TEC stacked together.
 
 2. We designed a grating mount and 3D printed it. You can create your own grating mount from PyOpticL. You’ll need to input the Littrow angle into your code, then run and check the design on FreeCAD and print it. 
 On the grating mount, we will attach three components – PZT, Grating, and parallel mirror. In our case, we are using PA4HKW as PZT, GH13-24V as grating for visible light, ME05S-P01 as the mirror. All the components are glued to the mount using optical adhesive. 
-![image](https://github.com/user-attachments/assets/2c8d226a-3b91-485d-aa92-6a2ab602f900) 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2c8d226a-3b91-485d-aa92-6a2ab602f900" width="700"/>
+</p>
+
 
 Figure 2: a) 3D printed grating mount. (b) grating, mirror and PZT glued to the mount. 
 
@@ -105,12 +111,18 @@ Grating Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=9026
 PZT Tutorial: https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=5030
 
 3. We use Km100PM as our main mount. From the KM100PM take the stage off. To check the thermal stability, we need to epoxy a thermistor (NTC 10K OHM) to the mount using a thermally conductive adhesive (8329TFF). 
-![image](https://github.com/user-attachments/assets/f044bff9-4559-488a-bad5-e5ae5a9eb57f) 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f044bff9-4559-488a-bad5-e5ae5a9eb57f" width="500"/>
+</p>
+
 
 Figure 3: (a) KM100PM mount with stage. (b) KM100PM without the stage. (c) The mount with thermistor glued. 
 
 4. Next, we combine our mount for housing the lens that will help to collimate the laser diode. We are using lens mount - SMR05, Lens tube – SM05L05, Lens adapter - S05TM09, Lens - C610TMD-B. The figure below shows how to combine them. 
-![image](https://github.com/user-attachments/assets/ffbdd53f-d35d-4397-a683-ccf1e2d300b5) 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ffbdd53f-d35d-4397-a683-ccf1e2d300b5" width="500"/>
+</p>
+ 
 
 Figure 4: (a) Parts for lens. (b) Combination of SM05L05, S05TM09, C610TMD-B. (c) Combined with the lens mount SMR05. 
 
@@ -119,17 +131,26 @@ You should be very careful handling the laser diode because it is ESD sensitive.
 
 6. Now, we need to combine all the bits together. First, attach the KM100PM mount on the Al plate stack (Figure 6). Then attach the grating mount (Figure 7). 
 
-![image](https://github.com/user-attachments/assets/017c69ac-59b0-4bb2-aac2-c37c1a55570c) 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/017c69ac-59b0-4bb2-aac2-c37c1a55570c" width="400"/>
+</p>
+
 
 Figure 6: KM100Pm mounted on the Al stack
 
-![image](https://github.com/user-attachments/assets/ec8d8d08-6942-4e93-8dd5-36f3cc5b90e9) 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ec8d8d08-6942-4e93-8dd5-36f3cc5b90e9" width="500"/>
+</p>
+
 
 Figure 7: (a) Side view with grating mount. (b) Top view with grating mount attached. 
 
 Before attaching the lens and laser diode mount to the main mount, we have to make sure the beam is collimated. The lens mount is screwed with the vertical leg of KM100PM.  Below is the figure with lens mount. 
 
-![image](https://github.com/user-attachments/assets/f5adafb2-d240-450e-9635-b888f427fba0)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f5adafb2-d240-450e-9635-b888f427fba0" width="500"/>
+</p>
+
 
 Figure 8: (a) Side view with the lens mount. (b) Top view with the lens mount. 
 
@@ -137,13 +158,19 @@ Electrical Connections:
 1. You have to solder the PZT, TEC and Thermistor. The PZT will be connected to a PZT controller MDT693B. 
 2. The Thermistor and the TEC will be connected to Koheron temperature controller, CTL200-0. If you don’t have Koheron temperature controller, they can be connected to laser diode current controller LDC205C. 
 
-![image](https://github.com/user-attachments/assets/588621b3-ae94-4e19-af97-ff378a95db6f)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/588621b3-ae94-4e19-af97-ff378a95db6f" width="500"/>
+</p>
+
 
 Figure 9: Koheron Temperature controller with a homemade cage. 
 
 3. The SR9A-DB9 cable will be connected to the current controller - LDC205C.
 
 Congratulations!! You just built a laser.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/774b2ccd-8e17-4703-a62d-292a7d8ad4c8" width="500"/>
+</p>
 
 Please always wear proper eye safety goggles at all times when working with laser diodes. It is recommended you complete a laser safety course before attempting any work with a laser. 
 
