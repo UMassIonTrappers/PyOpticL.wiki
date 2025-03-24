@@ -1,5 +1,24 @@
 ## Quickstart Guide
-**Our goal in this guide is to create this simple example baseplate**  
+
+
+1. Launch FreeCAD 
+2. Open a new document (Ctrl + N):  
+   <img width="218" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/b7f42c17-0c3d-41cf-80d3-b917ff01af9b">  
+
+3. Navigate to "Macro" > "Macros ..."  
+   <img width="206" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c89f2e84-e3f1-493b-bf53-f65630b40073">
+
+4. Select the location of your script in the "User macros location:" bar  
+   <img width="437" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/44872b2f-5568-49f5-a5fd-f2c80116e775">
+
+5. Now select your script in the list and hit "Execute"!  
+   <img width="491" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/731ee8da-2c4d-4d9a-a31a-9bfad642ba94">
+
+Once you've run your script once it will then also appear in the "Macro" > "Recent macros" drop down list  
+Or you can re-run your last macro with Ctrl-Shift-1
+
+
+# How-to create a macro script to generate a simple example baseplate:
 
 <img height="350" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/91bd888c-445e-4395-8226-3a4cbce72092">
 <img height="350" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/0735455e-8161-4ce9-9bf4-3346da3bd8be">
