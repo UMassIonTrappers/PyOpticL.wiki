@@ -1,17 +1,19 @@
 ## Quickstart Guide
 
 
-1. Launch FreeCAD 
-2. Open a new document (Ctrl + N):  
+1. Open a new document (Ctrl + N) in FreeCAD:  
    <img width="218" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/76993396/b7f42c17-0c3d-41cf-80d3-b917ff01af9b">  
 
-3. Navigate to "Macro" > "Macros ..."  
+   > If you do not open a new document (Ctrl + N) in FreeCAD, then FreeCAD will have no where to put the model it creates from your script...
+   > It will look like 'nothing is happening'.
+
+2. Once you have a new document open, then Navigate to "Macro" > "Macros ..."  
    <img width="206" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c89f2e84-e3f1-493b-bf53-f65630b40073">
 
-4. Select the location of your script in the "User macros location:" bar  
+3. Select the location of your script in the "User macros location:" bar  
    <img width="437" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/44872b2f-5568-49f5-a5fd-f2c80116e775">
 
-5. Now select your script in the list and hit "Execute"!  
+4. Now select your script in the list and hit "Execute"!  
    <img width="491" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/731ee8da-2c4d-4d9a-a31a-9bfad642ba94">
 
 Once you've run your script once it will then also appear in the "Macro" > "Recent macros" drop down list  
