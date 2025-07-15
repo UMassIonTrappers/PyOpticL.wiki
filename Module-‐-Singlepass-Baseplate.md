@@ -7,7 +7,7 @@ A **Single Pass AOM** (Acousto-Optic Modulator) modular design, referred to as *
 
 The CAD design for **singlepass** includes the following components:
 - A pair of input mirrors for alignment.
-- An AOM for acousto-optic modulation (**Isomet M1250-T200L-0.5**).
+- An AOM for acousto-optic modulation (**Isomet M1250-T200L-0.5**) mounted on a metal adapter to ensure proper heat dissipation.
 - A pair of lenses for beam diameter reduction.
 - A half-wave plate combined with a polarizing beam splitter to control the pass-through power.
 - A pair of output mirrors at the end of the system.
