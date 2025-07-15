@@ -50,5 +50,3 @@ The CAD design includes the following components:
 * [Doublepass_f100.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Doublepass_Baseplate/Doublepass_f100.step)
 
 <img src="https://github.com/user-attachments/assets/000ca010-1938-455d-a431-3024eef88f75" alt="doublepass_f100_drawing" width="50%" />
-
-
