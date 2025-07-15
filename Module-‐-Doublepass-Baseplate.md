@@ -54,10 +54,13 @@ The CAD design includes the following components:
 # Alignment Procedure
 
 1. Clear out a space for all of your optics.
+<img width="567" height="336" alt="image" src="https://github.com/user-attachments/assets/a5dfefd1-e38d-478c-a973-038bf2b00901" />
 
 2. Starting with the light coming out of the PBS, set up the AOM with the crystal facet normal to the beam path, making sure that the laser goes through the middle of the aperture in the AOM.
+<img width="605" height="349" alt="image" src="https://github.com/user-attachments/assets/3b03a331-522f-4ae4-90db-bfcf484c9929" />
 
 3. Turn on the AOM at the maximum rated power with a frequency close to the target frequency.
+<img width="518" height="331" alt="image" src="https://github.com/user-attachments/assets/00065e62-442b-4887-bdbc-a678222b7956" />
 
 4. Adjust the angle of the AOM to maximize the amount of power in the first-order diffracted beam; you might also need to adjust the lateral position slightly; bolt this down when you are finished.
    - We usually adjust the angle of our AOMs using KM100PM prism mounts, but if you want extra degrees of rotational freedom, then you can use one of the four-axis tilters from Newport.
@@ -65,23 +68,30 @@ The CAD design includes the following components:
    - Note that for the Isomet AOMs, the positive diffraction orders are diffracted away from the SMA connector; the negative orders are diffracted toward the SMA connector.
    - You can check the datasheet for the AOM to find the target diffraction efficiency, but for red AOMs this will usually be ~80% and for blue it might be more like ~65%.
    - When the efficiency is optimized, you should try adjusting the frequency over the operational range of the AOM and make sure that the efficiency does not drop off towards the edges. You might have to adjust the angle of the AOM to keep the efficiency high over the target frequency range. When making this measurement, make sure the unshifted beam is totally blocked (e.g., with an iris).
+<img width="530" height="339" alt="image" src="https://github.com/user-attachments/assets/6ead4028-4621-4030-b0de-4a1c52974e84" />
 
 5. Turn off the AOM, and place a flat mirror at a distance of 2 × (focal length of lens in the double pass) in front of the center of the AOM. Adjust the angle of the mirror so that the reflected beam overlaps perfectly with the input beam.
    - **Note about lens choice:** the choice is a tradeoff between size and ease of alignment. A small focal length makes a tight setup but can be difficult to optimize. Recommend at least 50 mm, but 100 mm might be easier the first few times.
+<img width="528" height="337" alt="image" src="https://github.com/user-attachments/assets/e44aa764-1a74-4d23-a35f-8c583a4383e3" />
 
 6. Place a quarter waveplate in front of the AOM at a distance of 0.5 × (focal length of lens in the double pass); adjust the angle of the waveplate to maximize the power that gets through the PBS.
+<img width="530" height="340" alt="image" src="https://github.com/user-attachments/assets/acc22ce1-1c71-43fd-a0e6-06beb2ba0da0" />
 
 7. Here you have some options — pick whichever makes sense:
    - **a.** Fiber couple the beam that is transmitted through the PBS. For this you’ll need to add two mirrors and a fiber port; keep in mind you will also need an output fiber port. Note that you will take at least a ~60% power hit from coupling into the fiber.
    - **b.** Add two irises to mark the position of the beam transmitted through the PBS. Place them at two different points separated by some distance to mark the laser line.
+<img width="604" height="399" alt="image" src="https://github.com/user-attachments/assets/bb3d1d2e-0095-4e39-9d9c-79cb99da6bcd" />
 
 8. Insert the lens at a distance of 1 × (focal length of lens). Precisely adjust the position of the lens to make sure that the angle of the beam is not affected by the presence of the lens.
    - If you fiber coupled the beam, make sure the fiber coupling is still optimal; if you used irises, make sure the beam still passes through the center of both.
    - It is important in this step to adjust only the position of the lens; by making sure the lens does not deflect the beam, you get the beam aligned precisely on the center of the lens. Doing this step well ensures good double pass efficiency and minimizes frequency dependence of the efficiency.
+<img width="532" height="340" alt="image" src="https://github.com/user-attachments/assets/d55f69dd-c34c-4ccf-b66a-6a1725c99d58" />
 
 9. Insert an iris between the lens and the mirror; close the iris so that the unshifted (zero order) beam is blocked.
+<img width="530" height="346" alt="image" src="https://github.com/user-attachments/assets/cc363ded-3a8c-4606-9ef8-031b081a5508" />
 
 10. Turn the AOM back on. Make sure the iris is open enough for the diffracted beam to get through. If everything was done correctly, the diffracted beam should now reflect from the mirror back along the same output path you set up in step 7.
+<img width="536" height="347" alt="image" src="https://github.com/user-attachments/assets/a195d379-37b5-4190-9418-e7bcaddf0968" />
 
 11. Set up a power meter to measure the efficiency of the double pass; ideally this should be (single pass efficiency)².
    - If you see something much less than this, go back to step 8 and re-adjust the lens.
