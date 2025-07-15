@@ -4,7 +4,7 @@ The CAD design includes the following components:
 1. Pair of input mirrors.
 1. Half-wave plate (to control power to plate)
 1. Polarizing Beam Splitter (PBS) cube 
-1. Acousto-Optical Modulator
+1. Acousto-Optical Modulator with metal adapter to dissipate heat
 1. Lens (focal length from AOM)
 1. Quarter-wave plate to rotate the polarization of the light 1/4 once on each pass, allowing it to pass through the PBS.
 1. Iris to block zeroth-order light
@@ -20,6 +20,8 @@ The CAD design includes the following components:
 - The lens should be positioned between the AOM and the retro mirror, a focal length from each.
 - The quarter-wave plate should be placed between the retro mirror and the lens to minimize reflections from the lens surface, which could cause unwanted light leakage when the beam needs to be turned off.
 - The iris should be carefully positioned to completely block the zeroth-order light, ensuring that only diffracted light is transmitted.
+- The AOM must be mounted on a metal adapter to ensure proper heat dissipation. 
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/757cac1f-a153-4f19-8167-e627c591e1ea" alt="doublepass_f50_real" width="45%" />
   <img src="https://github.com/user-attachments/assets/5d332f5a-defc-4eb4-8ca6-a720dad9cfe6" alt="doublepass_f50_f100" width="45%" />
