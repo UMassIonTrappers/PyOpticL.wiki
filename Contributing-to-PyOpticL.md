@@ -14,7 +14,7 @@ Please tell us what you are working on and what you are trying to achieve with P
 
 ---
 
-## Types of contributions
+# Types of contributions
 
 We anticipate two types of contributors:
 1. Single Baseplate Developers
@@ -37,49 +37,53 @@ In these cases, we are happy to add baseplate designs to a folder within the Git
 		
 1. **Maintain Modularity:** Every part should be a distinct element to ensure modularity and compatibility with other baseplate elements. Groups of elements automatically become a new baseplate!
 		
-1. Follow best practices:
-	i. Align with the optical table grid (Imperial or Metric)
-	ii. Include an optical 'passthrough' so that plates can be chained together
-	iii. Provide sufficient degrees of freedom for each component requiring precise optical alignment (this generally means that 2 kinematic mirrors are required before every precision aligned optic). Micro-optical designs may be exempt from this requirement.
+1. **Follow best practices:**
+   * Align with the optical table grid (Imperial or Metric)
+   * Include an optical 'passthrough' so that plates can be chained together
+   * Provide sufficient degrees of freedom for each component requiring precise optical alignment (this generally means that 2 kinematic mirrors are required before every precision aligned optic). Micro-optical designs may be exempt from this requirement.
 		
 1. **Comment your code:** Describe your baseplates purpose and design logic.
 		
-1. Submit improvements: If your baseplate improves an existing design, please contact us so that we can review and update the example baseplates!
+1. **Submit improvements:** If your baseplate improves an existing design, please contact us so that we can review and update the example baseplates!
 
-# Optical Systems Engineers
+# 2. Optical Systems Engineers
 
-Researchers who intend on expanding PyOpticL as a tool (within the scope of its mission) to better address their research needs.
-
-This group of contributors may be nuanced and guidelines for contributions may need to be reviewed on a case-by-case basis. However, some generally themes will be:
+Researchers expanding PyOpticL to support larger-scale system designs or broader research goals.
 	
-1. Changes to PyOpticL as a tool should generally not change the scope of its mission. PyOpticL does not attempt to act as a physics engine, nor a fully-featured optical simulation suite. Some developers have considered exploring the interoperability of PyOpticL with other simulation engines in Python. For such work, consider forking PyOpticL and developing a special purpose built tool with a separate mission
+## **Stay within scope** 
+PyOpticL is not a physics engine or a full optical simulation. Extensions for interoperability (e.g., with other simulation engines) should be developed in forks.
+
+## Modifying `optomech.py`
+
+The optomech.py file is central to PyOpticL. It defines parts that are widely available or easy to 3D print. To keep collaboration and iteration simple:
 		
-1. The optomech.py file lies at the heart of PyOpticL's mission. Optomech acts as a database that anyone can benefit from using, since all of its parts are either immediately available off the shelf, or very easily 3D printed by our users. Our goal is to achieve exceptional ease of collaboration and iteration by keeping optomech.py general. Modifications to optomech.py should be:
-		
-	i. Constrained to generally available/widely used optical components. Components should be given general names in optomech.py which follow their product names from the manufacturer
+1. **Use general, standard components:** Name parts using manufacturer terminology
 			
-	ii. Of high precision (optical centers and relevant angles should be very carefully and robustly measured IN CAD SOFTWARE)
-			
-	iii. Self-contained and highly modular so that new components cannot affect existing components
+1. **Ensure Accuracy:** Optical centers and angles must be carefully measured _in_ CAD
+
+1. **Ensure Modularity:** New components should be self-contained and must not break or modify existing functionality
 		
-1. Large system development should conform to best practices for PyOpticL systems.
+## Large System Development 
+
+Larger systems should be structured as nested, modular subsystems composed of baseplates.
+
+### Best Practices:
 		
-	i. Systems should be laid out with subsystems, and subsystems should be laid out as a collections of baseplates
-			
-	ii. Subsytems should be composed out of pre-designed baseplates wherever possible to mitigate the development of duplicate plates and keep systems highly modular
-			
-	iii. Subsystems should generally have a series of plates which "tap" power from a main "bus" line designed into the input of each plate
-			
-	iv. Systems and subsystems should still respect the table grid. Beam handoff between plates should still align with the table grid (even when a fiber is being used, for the sake of modularity)
+1. **Hierarchy:** Systems are composed of subsystems and subsystems are composed of baseplates etc. 
+1. **Modularity:** Subsystems should be composed out of existing baseplates wherever possible to avoid duplicate plates and keep systems modular	
+1. **Interchangeability:** Subsystems should have plates which "tap" power from a main "bus" line
+1. **Grid Alignment:**
+   1. Align beam handoff between plates to the table grid.
+   1. Even fiber couplers should respect the grid for modularity
+	
 		
-		
-## How to Contribute to optimech.py
+# How to Contribute to optimech.py
 	
 1. JOIN THE DISCORD and let us know what you are working on!
 	
 1. Fork the PyopticL repository
 	
-1. Make local changes to the optomech file following the Model Import Guide [https://github.com/UMassIonTrappers/PyOpticL/wiki#model-import-guide]
+1. Make local changes to the `optomech.py` file following the Model Import Guide [https://github.com/UMassIonTrappers/PyOpticL/wiki#model-import-guide]
 	
 	a. Keep your changes contained to modular blocks of code that can be efficiently reviewed and merged
 		
