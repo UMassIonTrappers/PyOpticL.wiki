@@ -12,36 +12,39 @@ email: rniffenegger at umass dot edu
 You can join with the link here: https://discord.gg/neykWFc5
 Please tell us what you are working on and what you are trying to achieve with PyOpticL - you may find other researchers already working on a similar goal :) Please ensure you are using 2FA on Discord.
 
+---
 
-For PyOpticL development, we anticipate that most contributors will fall into one of two main categories.
+## Types of contributions
 
-1. Single baseplate development
-1. Full System Development
+We anticipate two types of contributors:
+1. Single Baseplate Developers
+1. Full System Developers/ Optical Systems Engineers
 
-# Single Baseplate development
+# 1. Single Baseplate development
 
 Researchers using PyOpticL as a tool to build specific baseplates that may be isolated from a larger system
 
 PyOpticL is a helpful tool for developing space efficient and performant optical subsystems. We recognize that some labs will leverage PyOpticL to achieve a limited scope of goals (e.g. a single baseplate to lock the frequency of a laser; a single baseplate to shutter a laser with an AOM, etc…)
 	
-In these cases, we are happy to add baseplate designs to a folder within the GitHub repository for 'one-off' designs. In order to push such a baseplate design, please consider the following guidelines
+In these cases, we are happy to add baseplate designs to a folder within the GitHub repository for 'one-off' designs. In order to push such a baseplate design, please consider the following guidelines:
 	
-1. Ensure that your baseplate has not been created already, and that its purpose cannot be achieved solely with existing example plates
+1. **Check for duplication:** Ensure your design is not already covered by an existing example
 		
-1. Avoid the use of custom adapters and mounts wherever possible! PyOpticL's mission is to provide highly modular layout tools and a reliance on highly custom parts and mounts goes directly against its main purpose!
+1. **Avoid custom parts:** Use standard, modular components. PyOpticL's mission is to provide highly modular layout tools and a reliance on highly custom parts and mounts goes directly against its main purpose!
 		
-1. Necessary changes to optomech.py should be written in a separate fork and submitted for merging once they are working. Please read below for our guidelines of Modification of optomech.py
+1. **Submit changes via fork**: if you need to modify `optomech.py`, do so in a fork and submit a pull request once tested. 
+( See Modifying `optomech.py` below)
 		
-1. Likewise, ensure that each part used in the design is placed as a separate element to ensure modularity and compatibility with other baseplate elements. (Remember that if you wish to couple parts in many places, you can define a Python function to place a group of elements together)
+1. **Maintain Modularity:** Every part should be a distinct element to ensure modularity and compatibility with other baseplate elements. Groups of elements automatically become a new baseplate!
 		
-1. Ensure that your baseplate still conforms to PyOpticL best practices for:
-	i. Optical table grid alignment including bolt tholes for mounting (either Imperial or Metric)
-	ii. An optical 'passthrough' so that plates can be chained together
-	iii. Sufficient degrees of freedom for each component requiring precise optical alignment (this generally means that 2 kinematic mirrors are required before every precision aligned optic). Micro-optical designs may be exempt from this requirement.
+1. Follow best practices:
+	i. Align with the optical table grid (Imperial or Metric)
+	ii. Include an optical 'passthrough' so that plates can be chained together
+	iii. Provide sufficient degrees of freedom for each component requiring precise optical alignment (this generally means that 2 kinematic mirrors are required before every precision aligned optic). Micro-optical designs may be exempt from this requirement.
 		
-1. Comment your code with explanations of the baseplates purpose and how its purpose is achieved!
+1. **Comment your code:** Describe your baseplates purpose and design logic.
 		
-1. If a baseplate developer believes they have made improvements to the reference designs within PyOpticL which enhances the performance of an existing baseplate design, they should reach out to get in touch with us so that we can review and update the example baseplates!
+1. Submit improvements: If your baseplate improves an existing design, please contact us so that we can review and update the example baseplates!
 
 # Optical Systems Engineers
 
