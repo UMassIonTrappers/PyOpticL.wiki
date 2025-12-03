@@ -72,6 +72,8 @@ def example_baseplate(x=0, y=0, angle=0):
 ```
 It's important to save the baseplate instance here as it will be used to place all the components.
 
+**For users working with a metric optical table:** pass ```metric=True``` to the layout.baseplate function to switch from using a 1-inch grid with 1/4-20 bolts for baseplate mounting to using a 25mm grid with M6 bolts instead.
+
 Now we can begin placing beams and components  
 First we'll place a beam and an input fiberport:
 ```python
