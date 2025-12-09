@@ -24,7 +24,7 @@ for i in range(6):
 ```
 
 
-3D ray tracing:
+3D layouts from PyOpticL (rendered in Blender):
 
 ![redstone_prelim_render](https://github.com/user-attachments/assets/979d482c-05e8-4e63-ae86-492a952fd7cc)
 
