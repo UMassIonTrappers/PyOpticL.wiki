@@ -28,7 +28,7 @@ for i in range(6):
 
 ![redstone_prelim_render](https://github.com/user-attachments/assets/979d482c-05e8-4e63-ae86-492a952fd7cc)
 
-Full ['redstone'](https://minecraft.fandom.com/wiki/Tutorials/Redstone_computers) quantum computer:
+Full ['redstone'](https://minecraft.fandom.com/wiki/Tutorials/Redstone_computers) quantum computer layout made in PyOpticL (rendered in Blender):
 
 ![image](https://github.com/user-attachments/assets/d044d69e-76b9-4974-b5bb-9df68bdedbdc)
 
