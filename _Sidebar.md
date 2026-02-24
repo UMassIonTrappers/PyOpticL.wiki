@@ -22,5 +22,5 @@
   - ### [Raman](Subsystem-‐-Raman)
   - ### [SPAM](Subsystem-‐-SPAM)
 ---
-### PyOpticL V2.0
+### PyOpticL v2.0
 ---
