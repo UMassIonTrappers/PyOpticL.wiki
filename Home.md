@@ -86,48 +86,6 @@ baseplate.place_element_along_beam("Beam Splitter", optomech.cube_splitter, beam
                                    beam_index=0b1, distance=40, angle=...)
 ```
 
-### How to Create a Component Class
-
-General conventions:
-* Component naming should follow a clear convention. In the case of an off-the-shelf component, the name should follow:
-  type_of_component_partnumber, e.g. `mirror_mount_km01`
-  For custom components try to use highly descriptive names such as `isomet_aom_bracket_for_km100`.
-* Transparency in calculations. Always try to make it clear where positions or values are derived from. If possible, define important positions as named constants and reference them as needed. Hand-calculating values from measurements and hardcoding them directly is typically discouraged.
-
-A component class is a Python class that controls both the parameters and the geometry of a part.
-
-#### Class Variables (optional)
-Pre-defined constants such as:
-* colors used for display
-* bolt standards used for mounting
-* important dimensions or offsets used in geometry and drilling
-
-#### `__init__()`
-The init function is where you define all user-adjustable parameters. In practice this means adding properties that appear in the FreeCAD property panel, such as:
-* `Drill` (whether the part should generate drilling)
-* sizes (lengths, diameters, thicknesses)
-* optional configuration toggles
-These properties need to be loaded as FreeCAD properties as such:
-obj.addProperty('App::PropertyLength', 'Width').Width = width
-This is also where any optical properties are defined. The available optical properties are:
-* transmission: Whether the beam continues through the component
-* reflection_angle: Angle used for reflected/pick-off beam direction
-* diffraction_angle: Angle used for diffracted beam direction
-* diffraction_dir: Which way diffraction goes (forward/backward directions)
-* focal_length: Effective focal length for lens-like components
-* max_angle: Maximum supported beam incidence/placement angle
-* max_width: Maximum supported beam width/aperture
-* block_width: Width of region treated as blocking/clipping the beam
-* optical_axis_offset: Offset between mechanical center and optical axis
-
-
-#### `execute()`
-This is where the geometry is created (or updated) when FreeCAD recomputes. During this function the following should be defined:
-* obj.Shape: the objects geometry represented as a FreeCAD Part object
-* obj.DrillPart the drilling for the component (if applicable) also as a FreeCAD Part object
-For more info on defining FreeCAD Part objects in python, see the FreeCAD documentation
-
-
 # How-to create a macro script to generate a simple example baseplate:
 
 <img height="350" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/91bd888c-445e-4395-8226-3a4cbce72092">
@@ -423,6 +381,48 @@ These two selections both output the same center point of the pin slot.
 
 
 **Congratulations! You can now import new models into PyOpticL. Check out the [optomech library](https://github.com/UMassIonTrappers/PyOptic/blob/main/PyOptic/optomech.py) for examples on how to create full PyOpticL components.**
+
+### How to Create a Component Class
+
+General conventions:
+* Component naming should follow a clear convention. In the case of an off-the-shelf component, the name should follow:
+  type_of_component_partnumber, e.g. `mirror_mount_km01`
+  For custom components try to use highly descriptive names such as `isomet_aom_bracket_for_km100`.
+* Transparency in calculations. Always try to make it clear where positions or values are derived from. If possible, define important positions as named constants and reference them as needed. Hand-calculating values from measurements and hardcoding them directly is typically discouraged.
+
+A component class is a Python class that controls both the parameters and the geometry of a part.
+
+#### Class Variables (optional)
+Pre-defined constants such as:
+* colors used for display
+* bolt standards used for mounting
+* important dimensions or offsets used in geometry and drilling
+
+#### `__init__()`
+The init function is where you define all user-adjustable parameters. In practice this means adding properties that appear in the FreeCAD property panel, such as:
+* `Drill` (whether the part should generate drilling)
+* sizes (lengths, diameters, thicknesses)
+* optional configuration toggles
+These properties need to be loaded as FreeCAD properties as such:
+obj.addProperty('App::PropertyLength', 'Width').Width = width
+This is also where any optical properties are defined. The available optical properties are:
+* transmission: Whether the beam continues through the component
+* reflection_angle: Angle used for reflected/pick-off beam direction
+* diffraction_angle: Angle used for diffracted beam direction
+* diffraction_dir: Which way diffraction goes (forward/backward directions)
+* focal_length: Effective focal length for lens-like components
+* max_angle: Maximum supported beam incidence/placement angle
+* max_width: Maximum supported beam width/aperture
+* block_width: Width of region treated as blocking/clipping the beam
+* optical_axis_offset: Offset between mechanical center and optical axis
+
+
+#### `execute()`
+This is where the geometry is created (or updated) when FreeCAD recomputes. During this function the following should be defined:
+* obj.Shape: the objects geometry represented as a FreeCAD Part object
+* obj.DrillPart the drilling for the component (if applicable) also as a FreeCAD Part object
+For more info on defining FreeCAD Part objects in python, see the FreeCAD documentation
+
 
 ## Video Guide for Importing and Drawing
 **Importing Demo**
