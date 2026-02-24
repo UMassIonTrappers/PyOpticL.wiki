@@ -19,6 +19,115 @@
 Once you've run your script once it will then also appear in the "Macro" > "Recent macros" drop down list  
 Or you can re-run your last macro with Ctrl-Shift-1
 
+### PyOpticL Components and Terminology
+
+
+#### Baseplate
+A baseplate is the base object you build designs on. It represents a physical plate, and all objects placed onto it are positioned relative to the baseplate.
+
+A baseplate also provides the helper functions used to build layouts:
+- Adding beam paths
+- Placing elements at fixed coordinates
+- Placing elements *along the beam* (so you don’t have to hand-calculate positions)
+
+#### Component
+A component is any optical or mechanical element you place onto a baseplate: mirrors, waveplates, fiberports, mounts, adapters, and so on.
+
+#### Component Class
+A component class is the “definition” of a part in the library. This is a Python class that describes:
+- what parameters the user can adjust (drilling on/off, sizes, options, etc.)
+- how the 3D geometry is created when FreeCAD recomputes
+- what drilling geometry (if any) should be applied to the baseplate
+
+#### Beam Path
+A beam path is an object that allow geometric simulation of an optical beam as it travels through the layout.
+
+### PyOpticL Usage Basics
+
+At the top of most designs you will create a **baseplate**, then add one or more **beam paths**, then place components either at fixed coordinates or along a beam.
+
+#### 1) Create a baseplate
+A design usually starts by defining a baseplate (often inside a function so it can be imported into other files):
+
+```python
+baseplate = layout.baseplate(...)
+```
+
+#### 2) Add a beam path
+Once you have a baseplate, add a beam path:
+
+```python
+beam = baseplate.add_beam_path(x=..., y=..., angle=...)
+```
+
+#### 3) Place components at fixed coordinates
+To place a component at a specific x/y coordinate on the baseplate, use `baseplate.place_element(...)`. You provide:
+- a name (label in the tree)
+- the component class (usually from `optomech`)
+- x/y coordinates
+- an angle
+
+Example:
+
+```python
+baseplate.place_element("Input Fiberport", optomech.fiberport_mount_hca3,
+                        x=..., y=..., angle=...)
+```
+
+#### 4) Place components along the beam path
+To place components *along the beam*, use `place_element_along_beam(...)`. Unlike fixed components, the position of an inline component is defined by one of the following:
+- the distance from the last component in the beam path
+- a absolute x or y coordinate
+By placing components along the beam path, designs can be created such that they can dynamically adjust to any changes made.
+
+Example:
+
+```python
+baseplate.place_element_along_beam("Beam Splitter", optomech.cube_splitter, beam,
+                                   beam_index=0b1, distance=40, angle=...)
+```
+
+### How to Create a Component Class
+
+General conventions:
+* Component naming should follow a clear convention. In the case of an off-the-shelf component, the name should follow:
+  type_of_component_partnumber, e.g. `mirror_mount_km01`
+  For custom components try to use highly descriptive names such as `isomet_aom_bracket_for_km100`.
+* Transparency in calculations. Always try to make it clear where positions or values are derived from. If possible, define important positions as named constants and reference them as needed. Hand-calculating values from measurements and hardcoding them directly is typically discouraged.
+
+A component class is a Python class that controls both the parameters and the geometry of a part.
+
+#### Class Variables (optional)
+Pre-defined constants such as:
+* colors used for display
+* bolt standards used for mounting
+* important dimensions or offsets used in geometry and drilling
+
+#### `__init__()`
+The init function is where you define all user-adjustable parameters. In practice this means adding properties that appear in the FreeCAD property panel, such as:
+* `Drill` (whether the part should generate drilling)
+* sizes (lengths, diameters, thicknesses)
+* optional configuration toggles
+These properties need to be loaded as FreeCAD properties as such:
+obj.addProperty('App::PropertyLength', 'Width').Width = width
+This is also where any optical properties are defined. The available optical properties are:
+* transmission: Whether the beam continues through the component
+* reflection_angle: Angle used for reflected/pick-off beam direction
+* diffraction_angle: Angle used for diffracted beam direction
+* diffraction_dir: Which way diffraction goes (forward/backward directions)
+* focal_length: Effective focal length for lens-like components
+* max_angle: Maximum supported beam incidence/placement angle
+* max_width: Maximum supported beam width/aperture
+* block_width: Width of region treated as blocking/clipping the beam
+* optical_axis_offset: Offset between mechanical center and optical axis
+
+
+#### `execute()`
+This is where the geometry is created (or updated) when FreeCAD recomputes. During this function the following should be defined:
+* obj.Shape: the objects geometry represented as a FreeCAD Part object
+* obj.DrillPart the drilling for the component (if applicable) also as a FreeCAD Part object
+For more info on defining FreeCAD Part objects in python, see the FreeCAD documentation
+
 
 # How-to create a macro script to generate a simple example baseplate:
 
