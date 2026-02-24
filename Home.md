@@ -21,7 +21,6 @@ Or you can re-run your last macro with Ctrl-Shift-1
 
 ### PyOpticL Components and Terminology
 
-
 #### Baseplate
 A baseplate is the base object you build designs on. It represents a physical plate, and all objects placed onto it are positioned relative to the baseplate.
 
