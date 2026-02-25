@@ -277,6 +277,8 @@ if __name__ == "__main__":
 Once you've run your script once it will then also appear in the "Macro" > "Recent macros" drop down list  
 Or you can re-run your last macro with Ctrl-Shift-1
 
+Lastly you can use the **Export Cart** function to prepare an order list of parts for the design and the **Export STLs** function to export all baseplates and adapters for fabrication.
+
 **Congratulations! You're ready to start making your own layouts in PyOpticL, so get making!**
 
 
