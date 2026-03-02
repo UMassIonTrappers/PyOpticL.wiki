@@ -10,6 +10,8 @@
 
 https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Sr88_apparatus.py
 
+<img src="https://github.com/user-attachments/assets/5e055344-8273-4f93-b434-f0b63a8e18fb" />
+
 
 ```python
 import time
