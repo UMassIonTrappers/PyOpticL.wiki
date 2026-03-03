@@ -10,7 +10,7 @@
 
 https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Sr88_apparatus.py
 
-<img src="https://github.com/user-attachments/assets/5e055344-8273-4f93-b434-f0b63a8e18fb" />
+<img alt="image" src="https://github.com/user-attachments/assets/2b61827e-5624-4590-b8a4-2e94640a9535" />
 
 
 ```python
