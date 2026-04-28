@@ -1,15 +1,20 @@
+
+### PyOpticL v2.0
+  - ### [Home](Home-‐-v2.0)
+
+---
+### Legacy Wiki - PyOpticL v1
+
 - ### General
   - ### [Home](Home)
   - ### [Contributing to PyOpticL](Contributing-to-PyOpticL)
   - ### [CoverBox](CoverBox)
----
 - ### Apparatus
   - ### Quantum Optics
     - ### [Project-Redstone](Apparatus-‐-Quantum-Optics-‐-Project-Redstone)
   - ### Trapped Ions
     - ### [Calcium](Apparatus-‐-Trapped-Ions-‐-Calcium)
     - ### [Strontium](Apparatus-‐-Trapped-Ions-‐-Strontium)
----
 - ### Module
   - ### [Doublepass Baseplate](Module---Doublepass-Baseplate)
   - ### [ECDL with Isolation Baseplate](Module-‐-ECDL-with-Isolation-Baseplate)
@@ -21,8 +26,3 @@
   - ### [Photoionization Laser](Subsystem-‐-Photoionization-Laser)
   - ### [Raman](Subsystem-‐-Raman)
   - ### [SPAM](Subsystem-‐-SPAM)
----
-### PyOpticL v2.0
----
-- ### General
-  - ### [Home](Home-‐-v2.0)
