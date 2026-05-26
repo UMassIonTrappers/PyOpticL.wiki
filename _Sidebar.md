@@ -1,12 +1,12 @@
 
 ### PyOpticL v2.0
-  - ### [Home](Home-‐-v2.0)
+  - ### [Home](Home)
 
 ---
 ### Legacy Wiki - PyOpticL v1
 
 - ### General
-  - ### [Home](Home)
+  - ### [Home](Home-v1)
   - ### [Contributing to PyOpticL](Contributing-to-PyOpticL)
   - ### [CoverBox](CoverBox)
 - ### Apparatus
