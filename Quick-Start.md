@@ -27,7 +27,7 @@ from PyOpticL import settings
 settings.set_measurement_system("metric")
 ```
 
-For a full list of global parameters and how to set them, see the [Global Parameters]() documentation.
+For a full list of global parameters and how to set them, see the [Global Parameters](https://github.com/UMassIonTrappers/PyOpticL/wiki/Global-Parameters) documentation.
 
 ### Instantiate component definitions
 
