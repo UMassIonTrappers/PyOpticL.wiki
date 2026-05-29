@@ -1,5 +1,5 @@
 
-### PyOpticL
+### PyOpticL v2.0
   - ### [Home](Home)
     ### Basics
     - ### [Classes and Terminology](Classes-and-Terminology)
