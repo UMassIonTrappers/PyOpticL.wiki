@@ -1,6 +1,12 @@
 
 ### PyOpticL v2.0
   - ### [Home](Home)
+    ### Basics
+    - ### [Classes and Terminology](Classes-and-Terminology)
+    - ### [Usage Basics](Usage-Basics)
+    - ### [Component Definitions](Component-Definitions)
+    ### Tutorials
+    - ### [Quick Start](Quick-Start)
 
 ---
 ### Legacy Wiki - PyOpticL v1
