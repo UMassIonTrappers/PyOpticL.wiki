@@ -1,4 +1,4 @@
-### PyOpticL Components and Terminology
+### PyOpticL Classes and Terminology
 
 #### Object
 An instance of the layout class or any of its subclasses (components, beams, etc.).
