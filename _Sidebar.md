@@ -7,6 +7,7 @@
     - ### [Component Definitions](Component-Definitions)
     ### Tutorials
     - ### [Quick Start](Quick-Start)
+    - ### [Contribution Guide](Contribution-Guide)
 
 ---
 ### Legacy Wiki - PyOpticL v1
