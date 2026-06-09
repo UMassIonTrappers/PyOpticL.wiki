@@ -57,9 +57,9 @@ These layouts can be recompiled at arbitrary scales by calling different diction
 
 # Files and Drawings
 
-[420nm_Rb_Saturation_Absorption_Spetroscopy.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/Saturation_Absorption_Spetroscopy.step)
+[420nm_Rb_Saturation_Absorption_Spetroscopy.step](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/Saturation_Absorption_Spetroscopy.step)
 
-[420nm_Rb_Saturation_Absorption_Spetroscopy_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/drawing/Saturation_Absorption_Spetroscopy_topview.pdf)
+[420nm_Rb_Saturation_Absorption_Spetroscopy_topview.pdf](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/drawing/Saturation_Absorption_Spetroscopy_topview.pdf)
 
 <img src="https://github.com/user-attachments/assets/bdbc0813-8cec-49aa-8661-d742cda1f36b" alt="Rb SAS drawing" width="50%" />
 
@@ -68,6 +68,6 @@ These layouts can be recompiled at arbitrary scales by calling different diction
 
 To increase the signal to noise of the Rb spectrum, we heat the vapor cell to over 100C. Insulating the cell make it easier to heat, so we use a 3D printed enclosure to hold the Rb vapor cell made from 'High temperature' SIRAYA Tech Professional UV Resin.
 
-* [rb_cell_holder_base.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/rb_cell_holder_base.stl)
+* [rb_cell_holder_base.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/rb_cell_holder_base.stl)
 
-* [rb_cell_holder_top.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/rb_cell_holder_top.stl)
+* [rb_cell_holder_top.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/Saturation_Absorption_Spectroscopy/rb_cell_holder_top.stl)
