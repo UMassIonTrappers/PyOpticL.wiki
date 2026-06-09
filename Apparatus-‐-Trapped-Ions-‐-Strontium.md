@@ -8,7 +8,7 @@
 1. Qubit State preparation and Measurement (SPAM) ( 674 nm laser)
 1. Zeeman Qubit (Raman Laser 422 nm)
 
-https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Sr88_apparatus.py
+https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Sr88_apparatus.py
 
 <img alt="image" src="https://github.com/user-attachments/assets/2b61827e-5624-4590-b8a4-2e94640a9535" />
 
