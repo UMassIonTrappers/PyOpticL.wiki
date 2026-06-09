@@ -10,16 +10,34 @@
   <img src="https://github.com/user-attachments/assets/dc8160a5-611e-435b-b4a2-1aa3252fd33f" width="900"/>
 </p>
 
-https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Subsystem/laser_cooling_subsystem.py
+[v2.0 laser_cooling_subsystem](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Designs/laser_cooling_subsystem.py)
+
+[v1.0 laser_cooling_subsystem](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Subsystem/laser_cooling_subsystem.py)
 
 **Function**
 ```python
-def laser_cooling_subsystem(x=0, y=0, angle=0, thumbscrews=True, littrow_angle = littrow_angle):
-    ECDL(x=21.3 + x,y=4 + y, angle=90+angle, littrow_angle = littrow_angle)
-    ECDL_isolator_baseplate(x=24 + x, y= 9 + y, angle=layout.cardinal['up']+angle)
-    telescope(x=24 + x, y=16 + y, angle=90+angle)
-    Rb_SAS(x=10 + x, y=20 + y, thumbscrews=thumbscrews)
-    doublepass_f50(x=17 + x, y=26.5 + y, thumbscrews=thumbscrews)
+
+from PyOpticL.layout import Layout
+from PyOpticL.utils import Dimension as dim
+from PyOpticL.utils import fix_relative_imports
+
+fix_relative_imports()
+
+from doublepass import doublepass
+from ecdl.ecdl import ecdl
+from scalable_rb_sas.scalable_rb_sas import rb_sas
+from singlepass import singlepass
+
+laser_cooling_subsystem = Layout("Laser Cooling Subsystem")
+
+laser_cooling_subsystem.add(ecdl, position=(0, 0, 0), rotation=180)
+laser_cooling_subsystem.add(rb_sas, position=(dim(-6, "grid"), dim(-17, "grid"), 0), rotation=90)
+laser_cooling_subsystem.add(singlepass, position=(dim(-14, "grid"), dim(-6, "grid"), 0), rotation=90)
+laser_cooling_subsystem.add(doublepass, position=(dim(-20, "grid"), dim(-5, "grid"), 0), rotation=90)
+
+if __name__ == "__main__":
+    laser_cooling_subsystem.recompute()
+
 ```
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8b7048bb-2b03-4ea6-8725-5f7bbc925676" width="500"/>
