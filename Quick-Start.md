@@ -20,7 +20,7 @@ from PyOpticL import (
     cardinal_angle, # Dictionary of angles for standard cardinal directions
     turn_angle, # Dictionary of angles for standard "turns" using mirrors
 )
-from PyOpticL.library import baseplate, optics, Thorlabs # Library of general-purpose component definition classes
+from PyOpticL.library import baseplate, optics, thorlabs # Library of general-purpose component definition classes
 
 from half_inch_library import mirror, waveplate, beamsplitter_cube # Default component definitions (1/2 inch optics from Thorlabs)
 
