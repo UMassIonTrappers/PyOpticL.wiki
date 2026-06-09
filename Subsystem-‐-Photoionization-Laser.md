@@ -11,7 +11,7 @@ Photoionization of <sup>88</sup>Sr requires subsystems at 405 nm and 461 nm. At 
 
 ![image](https://github.com/user-attachments/assets/34763922-f69d-43ec-9802-f69d26b3afd7)
 
-https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Subsystem/Photoionization_subsystem.py
+https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Subsystem/Photoionization_subsystem.py
 
 **Function**
 
@@ -28,6 +28,8 @@ grating_pitch_d = 1/3600   # Lines per mm
 littrow_angle = np.arcsin(wavelength/(2*grating_pitch_d))*180/np.pi
 print("current wavelength is " + str(wavelength * 1e6) + " nm")
 print("current littrow angle is " + str(littrow_angle))
+
+
 def PI_subsystem_ECDL(x=0, y=0, angle=0, thumbscrews=True, littrow_angle = littrow_angle):
 
     ECDL(x=4.3 + x, y=-4 + y, angle = 90 + angle, littrow_angle = littrow_angle) # modeling of a home-made laser
