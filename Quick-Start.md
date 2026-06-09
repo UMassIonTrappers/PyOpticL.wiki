@@ -11,7 +11,7 @@ example_baseplate.py
 ```
 
 
-### Imports
+### 1.1 Imports
 ```python
 from PyOpticL import (
     Component, # Base class for all physical components
@@ -27,7 +27,7 @@ from half_inch_library import mirror, waveplate, beamsplitter_cube # Default com
 
 ```
 
-### Global parameters
+### 1.2 Global parameters
 
 Before defining the layout, we can set any global PyOpticL parameters we need. For example, if we want to switch all applicable hardware to metric versions as well as set the "grid" units of the Dimension class to a 25mm grid, we can do so as follows:
 ```python
@@ -37,9 +37,6 @@ settings.set_measurement_system("metric")
 ```
 
 >For a full list of global parameters see [Global Parameters](https://github.com/UMassIonTrappers/PyOpticL/wiki/Global-Parameters).
-
-
-***
 
 
 ## 2. Build the layout
@@ -67,7 +64,7 @@ beam = baseplate.add(
 ```
 The rotation parameter here can be given either as a single angle (which will be applied as a rotation about the z-axis), or as a tuple of three angles (which will be applied as rotations about the x, y, and z axes, in that order). The starting direction for all rotations is the positive x direction.
 
-**Cardinal_angle** and **turn_angle** are dictionaries of convenient angles for layout creation. **Cardinal angle** contains standard top-down cardinal directions (left, right, up, down, ne, se, nw, sw) where "right" is 0 degrees, "up" is 90 degrees, etc. **Turn angle** is quite verbose. It represents the angle of a mirror needed to redirect a beam in the format "\<incoming direction>-\<outgoing direction>. 
+**cardinal_angle** and **turn_angle** are dictionaries of convenient angles for layout creation. **Cardinal angle** contains standard top-down cardinal directions (left, right, up, down, ne, se, nw, sw) where "right" is 0 degrees, "up" is 90 degrees, etc. **Turn angle** is quite verbose. It represents the angle of a mirror needed to redirect a beam in the format "\<incoming direction>-\<outgoing direction>. 
 > e.g. If a beam is coming from the right and you would like it to go up, you would use turn_angle["right-up"].
 
 ### 2.3 Add optics along the laser beam path
