@@ -9,7 +9,7 @@
 
 ![image](https://github.com/user-attachments/assets/007e08d6-16f4-4cd9-8cb5-545e2b10a10d)
 
-https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Subsystem/Raman_subsystem.py
+https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Subsystem/Raman_subsystem.py
 
 **Function**
 
