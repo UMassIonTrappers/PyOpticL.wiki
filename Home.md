@@ -36,6 +36,7 @@ Have a question or just want to chat about your designs?
 ### AMO Apparatus based on modular subsystems:
 * [Trapped Ions - Strontium](https://github.com/UMassIonTrappers/PyOpticL/wiki/Apparatus-%E2%80%90-Trapped-Ions-%E2%80%90-Strontium)
 * [Trapped Ions - Calcium](https://github.com/UMassIonTrappers/PyOpticL/wiki/Apparatus-%E2%80%90-Trapped-Ions-%E2%80%90-Calcium)
+* [Neutral Atoms - Rubidium](https://github.com/UMassIonTrappers/PyOpticL/wiki/Apparatus-%E2%80%90-Neutral-Atoms-%E2%80%90-Rubidium)
 
 ### Baseplate Examples and Designs:
 * [Designs](https://github.com/UMassIonTrappers/PyOpticL/tree/main/Designs)
