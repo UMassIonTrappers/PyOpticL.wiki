@@ -8,7 +8,7 @@ This subsystem is used to optically pump and measure the Zeeman qubit states for
 
 ![image](https://github.com/user-attachments/assets/39db2a59-d932-48b7-b68c-3c60af851a70)
 
-https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Subsystem/SPAM_subsystem.py
+https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Subsystem/SPAM_subsystem.py
 
 **Function**
 
