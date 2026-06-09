@@ -12,7 +12,7 @@ _Lasers can be dangerous if you do not wear proper eye protection or have no las
  
 
 ### ECDL components:
-1. Laser diode (Nichia, TopGaN etc.)
+1. Laser diode
 1. Collimation lens assembly (C610TMG-A lens f = 4mm, S05TM09 adapter, SM05L05 1/2inch lens tube, LMR05)
 1. Diffraction grating (GH13-36U) with parametrized Littrow angle
 1. PZT (PA4HKW) for tuning the length of the external cavity (and angle) controlling the wavelength
@@ -44,6 +44,9 @@ The custom and dynamic 3D printed cover box is needed for stable operation.
 
 This design ensures that the laser beam is properly aligned, collimated, and isolated to maintain laser stability.
 
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Designs/ECDL/ECDL.py
+
+
 # Implementation
 The grating mount angle can be customized for any wavelength depending on the diffraction grating. We use 420nm laser diodes and GH13-36U diffraction gratings (3600 lines / mm) for feedback. 
 
@@ -56,14 +59,14 @@ littrow_angle = np.arcsin(wavelength/(2*grating_pitch_d))*180/np.pi
 
 The stl and step files for this grating mount are here:
 
-* [Grating mount for 422nm.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.stl)
+* [Grating mount for 422nm.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/ECDL/Grating_for_422nm.stl)
 
-* [Grating mount for 422nm.step](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Grating_for_422nm.step)
+* [Grating mount for 422nm.step](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/ECDL/Grating_for_422nm.step)
 
 ### Laser enclosure
 We also enclose the laser within a 3D printed box for isolation from the environment, reducing thermal and acoustic noise. The box is designed to accept a Brewster window mount (BW20M) directly to the front to make it nearly air-tight. 
 
-* [Cover_for_ECDL.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/main/Design/Module/3DModel/ECDL/Cover_for_ECDL.stl)
+* [Cover_for_ECDL.stl](https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Module/3DModel/ECDL/Cover_for_ECDL.stl)
    
 <p align="center">
   <img src="https://github.com/user-attachments/assets/abcb3df2-cd27-46fd-a574-86100ee4ea1f" alt="ECDL with a cover box real" width="45%" />
