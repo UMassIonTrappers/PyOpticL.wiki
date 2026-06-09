@@ -7,6 +7,7 @@
     - ### [Component Definitions](Component-Definitions)
     ### Tutorials
     - ### [Quick Start](Quick-Start)
+    - ### [Tutorial](Tutorial)
     - ### [Contribution Guide](Contribution-Guide)
 
 ---
