@@ -1,6 +1,7 @@
 
 ### PyOpticL v2
   - ### [Home](Home)
+    - ### [v2.0 Highlights](https://github.com/UMassIonTrappers/PyOpticL/wiki/v2.0-Highlights)
     ### Basics
     - ### [Classes and Terminology](Classes-and-Terminology)
     - ### [Usage Basics](Usage-Basics)
