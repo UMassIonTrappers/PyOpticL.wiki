@@ -2,9 +2,15 @@
 
 Create a baseplate using PyOpticL.
 
-## 1. Create a FreeCAD Macro
+## 1. Create a new FreeCAD document *AND* Macro
 
-PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'. Create a new file:
+PyOpticL designs are Python scripts that run inside FreeCAD as 'macros' which run on documents. 
+
+1.1 First create a new document (CTRL + N)
+
+1.2 Second create a new macro.
+
+Create a new file:
 
 ```python
 example_baseplate.py
@@ -71,6 +77,9 @@ beam = example_baseplate.add(
 ```
 
 <img width="877" height="578" alt="image" src="https://github.com/user-attachments/assets/e32dfec6-d6e6-48ce-aa5a-056e688909d1" />
+
+>To run the macro and see your intermediate results hit "CTRL+SHIFT+R"
+
 
 The rotation parameter here can be given either as a single angle (which will be applied as a rotation about the z-axis), or as a tuple of three angles (which will be applied as rotations about the x, y, and z axes, in that order). The starting direction for all rotations is the positive x direction.
 
