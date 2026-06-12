@@ -8,9 +8,7 @@ PyOpticL designs are Python scripts that run inside FreeCAD as 'macros' which ru
 
 1.1 First create a new document (CTRL + N)
 
-1.2 Second create a new macro.
-
-Create a new file:
+1.2 Second create a new macro. (Macro > Macros > Create )
 
 ```python
 example_baseplate.py
