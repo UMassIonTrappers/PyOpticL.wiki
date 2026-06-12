@@ -76,7 +76,7 @@ beam = example_baseplate.add(
 
 <img width="877" height="578" alt="image" src="https://github.com/user-attachments/assets/e32dfec6-d6e6-48ce-aa5a-056e688909d1" />
 
->To run the macro and see your intermediate results hit "CTRL+SHIFT+R"
+>'Execute' the macro to see your intermediate results (you can then use "CTRL+SHIFT+R" as you make edits).
 
 
 The rotation parameter here can be given either as a single angle (which will be applied as a rotation about the z-axis), or as a tuple of three angles (which will be applied as rotations about the x, y, and z axes, in that order). The starting direction for all rotations is the positive x direction.
