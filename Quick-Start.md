@@ -10,21 +10,20 @@ PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'. Create 
 example_baseplate.py
 ```
 
+<img width="485" height="386" alt="image" src="https://github.com/user-attachments/assets/e62f1270-847b-4ac6-ab91-a5187c54bb8e" />
+
 
 ### 1.1 Imports
 ```python
-from PyOpticL import (
-    Component, # Base class for all physical components
-    BeamPath, # Class for defining a simulated beam path
-    dim, # Unit handling system for distance quantities
-    cardinal_angle, # Dictionary of angles for standard cardinal directions
-    turn_angle, # Dictionary of angles for standard "turns" using mirrors
-)
-from PyOpticL.library import baseplate, optics, thorlabs # Library of general-purpose component definition classes
+from PyOpticL.beam_path import BeamPath
+from PyOpticL.layout import Component # Base class for all physical components
+from PyOpticL.library import baseplate # Library of general-purpose baseplate component definition class
+from PyOpticL.utils import Dimension as dim # Unit handling system for distance quantities
+from PyOpticL.utils import cardinal_angle, fix_relative_imports, turn_angle # Dictionaries of angles for standard cardinal directions
 
-from half_inch_library import mirror, waveplate, beamsplitter_cube # Default component definitions (1/2 inch optics from Thorlabs)
+fix_relative_imports()
 
-
+from half_inch_library import beamsplitter_cube, mirror, waveplate # Default component definitions (1/2 inch optics from Thorlabs)
 ```
 
 ### 1.2 Global parameters
@@ -45,23 +44,34 @@ By creating an instance of the _Component_ class using one of our definitions, w
 
 ### 2.1 Define and create an instance of the baseplate.
 ```python
-baseplate_def = baseplate(
-    dimensions=(dim(4, "in"), dim(4, "in"), dim(1, "in")),
-    optical_height=dim(0.5, "in")
+# define and place the baseplate object
+example_baseplate = Component(
+    label="Example Baseplate",
+    definition=baseplate(
+        dimensions=(dim(100, "mm"), dim(100, "mm"), dim(1, "in")),
+        optical_height=dim(0.5, "in"),
+    ),
 )
 
-baseplate = Component(label="Example Baseplate", definition=baseplate_def)
+#Very last step -> Recompute the CAD
+if __name__ == "__main__":
+    example_baseplate.recompute()
 ```
 
 ### 2.2 Add the laser beam to the baseplate 
 
+> Make sure 'recompute' stays at the end of the macro
+
 ```python
-beam = baseplate.add(
+beam = example_baseplate.add(
     BeamPath(label="422nm Laser", wavelength=422),
     position=(0, dim(1, "in"), 0),
     rotation=cardinal_angle["right"],
-    )
+)
 ```
+
+<img width="877" height="578" alt="image" src="https://github.com/user-attachments/assets/e32dfec6-d6e6-48ce-aa5a-056e688909d1" />
+
 The rotation parameter here can be given either as a single angle (which will be applied as a rotation about the z-axis), or as a tuple of three angles (which will be applied as rotations about the x, y, and z axes, in that order). The starting direction for all rotations is the positive x direction.
 
 **cardinal_angle** and **turn_angle** are dictionaries of convenient angles for layout creation. **Cardinal angle** contains standard top-down cardinal directions (left, right, up, down, ne, se, nw, sw) where "right" is 0 degrees, "up" is 90 degrees, etc. **Turn angle** is quite verbose. It represents the angle of a mirror needed to redirect a beam in the format "\<incoming direction>-\<outgoing direction>". 
@@ -78,6 +88,8 @@ beam.add(
     rotation=cardinal_angle["right"],
 )
 ```
+<img width="398" height="341" alt="image" src="https://github.com/user-attachments/assets/3beb90b0-aef2-420d-be9c-861dae25993c" />
+
 
 There are 3 necessary arguments for placing a component along the beam:
 * The beam index
@@ -109,10 +121,13 @@ beam.add(
     rotation=turn_angle["up-right"],
 )
 ```
+<img width="486" height="355" alt="image" src="https://github.com/user-attachments/assets/1a822c70-799f-442c-9678-97c0d06673ea" />
 
-## 3. Finalize the macro
+## 3. Finalize the macro and recompute
 
-Lastly, in order for the layout to be generated we need to call __baseplate.recompute()__. However, in order to allow us to import this design for use in larger subsystems, we will make sure to only call this function when running the macro directly.
+At the end of our macro we have been calling __baseplate.recompute()__ to generate the layout. It should always be the last step.
+
+Also, in order to allow us to import this design for use in larger subsystems, we add the conditional check that this function is only called when running the macro directly, not when part of larger subsystem.
 ```python
 if __name__ == "__main__":
     baseplate.recompute()
@@ -120,54 +135,55 @@ if __name__ == "__main__":
 
 This leaves us with the final macro for our example baseplate design:
 ```python
-from PyOpticL import (
-    Component,
-    BeamPath,
-    dim,
-    cardinal_angle,
-    turn_angle,
+from PyOpticL.beam_path import BeamPath
+from PyOpticL.layout import Component
+from PyOpticL.library import baseplate
+from PyOpticL.utils import Dimension as dim
+from PyOpticL.utils import cardinal_angle, fix_relative_imports, turn_angle
+
+fix_relative_imports()
+
+from half_inch_library import beamsplitter_cube, mirror, waveplate
+
+# define and place the baseplate object
+example_baseplate = Component(
+    label="Example Baseplate",
+    definition=baseplate(
+        dimensions=(dim(100, "mm"), dim(100, "mm"), dim(1, "in")),
+        optical_height=dim(0.5, "in"),
+    ),
 )
-from PyOpticL.library import baseplate, optics, thorlabs
-
-from half_inch_library import mirror, waveplate, beamsplitter_cube
-
-baseplate_def = baseplate(
-    dimensions=(dim(4, "in"), dim(4, "in"), dim(1, "in")),
-    optical_height=dim(0.5, "in")
-)
-
-
-baseplate = Component(label="Example Baseplate", definition=baseplate_def)
-
-beam = baseplate.add(
-    BeamPath(label="422nm Laser", wavelength=422),
-    position=(0, dim(1, "in"), 0),
+# add a beam path to the baseplate
+beam = example_baseplate.add(
+    BeamPath(label="Beam"),
+    position=(0, 30, 0),
     rotation=cardinal_angle["right"],
 )
-
+# add a waveplate along the beam, 30 mm from the beam start
+beam.add(
+    waveplate(),
+    beam_index=0b1,
+    distance=30,
+    rotation=cardinal_angle["right"],
+)
+# add a cube beamsplitter along the beam, 40 mm from the waveplate
 beam.add(
     beamsplitter_cube(),
     beam_index=0b1,
-    distance=dim(30, "mm"),
+    distance=40,
     rotation=cardinal_angle["right"],
 )
-
-beam.add(
-    waveplate(),
-    beam_index=0b10,
-    distance=dim(30, "mm"),
-    rotation=cardinal_angle["right"],
-)
-
+# add a mirror along the reflected beam, 30 mm from the beamsplitter
 beam.add(
     mirror(),
     beam_index=0b11,
-    distance=dim(30, "mm"),
+    distance=30,
     rotation=turn_angle["up-right"],
 )
 
 if __name__ == "__main__":
-    baseplate.recompute()
+    example_baseplate.recompute()
+
 ```
 
 ## 4. Run the macro
