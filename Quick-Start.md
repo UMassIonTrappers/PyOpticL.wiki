@@ -1,5 +1,3 @@
-# Quick Start - Create a quick and simple baseplate using PyOpticL.
-
 ## 1. Create a new FreeCAD Macro
 
 PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'. 
@@ -7,9 +5,11 @@ PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'.
 1.1 Open FreeCAD, and navigate to "Macro" > "Macros ..."   in the top bar  
    <img width="206" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c89f2e84-e3f1-493b-bf53-f65630b40073">
 
-1.1 Change the "Users Macro Location" to the PyOpticL Designs folder:
+1.1 Change the "Users Macro Location" to the PyOpticL Designs folder
 
 >(e.g. C:/Users/<username>/AppData/Roaming/FreeCAD/v1-1/Mod/PyOpticL/Designs)
+>
+>All the predesigned modular layouts should already be in this folder after installation.
 
 1.2 'Create' a new macro with filetype '.py'
 
