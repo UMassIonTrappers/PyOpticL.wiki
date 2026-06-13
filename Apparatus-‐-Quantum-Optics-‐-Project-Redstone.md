@@ -70,6 +70,8 @@ if __name__ == "__main__":
 
 https://github.com/UMassIonTrappers/PyOpticL/blob/main/Designs/project_redstone/project_redstone.py
 
+>Note that the full layout takes time to render due to many optics.
+
 Rendered in FreeCAD:
 
 <img width="676" height="381" alt="image" src="https://github.com/user-attachments/assets/0eada4cf-8cb4-4ac6-9d12-39f5c68e936c" />
