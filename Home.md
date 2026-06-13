@@ -14,7 +14,8 @@ Run into any bugs?
 Have a question or just want to chat about your designs?  
 * Come join us on our [Discord](https://discord.gg/SPQ6aFVqqS)!
 
-
+Looking to contribute to PyOpticL?
+* [Contributing to PyOpticL](https://github.com/UMassIonTrappers/PyOpticL/wiki/Contributing-to-PyOpticL)
 
 ***
 
