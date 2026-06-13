@@ -1,21 +1,23 @@
-## Quick Start
+# Quick Start - Create a quick and simple baseplate using PyOpticL.
 
-Create a baseplate using PyOpticL.
+## 1. Create a new FreeCAD Macro
 
-## 1. Create a new FreeCAD document *AND* Macro
+PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'. 
 
-PyOpticL designs are Python scripts that run inside FreeCAD as 'macros' which run on documents. 
+1.1 Open FreeCAD, and navigate to "Macro" > "Macros ..."   in the top bar  
+   <img width="206" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c89f2e84-e3f1-493b-bf53-f65630b40073">
 
-1.1 First create a new document (CTRL + N)
+1.1 Change the "Users Macro Location" to the PyOpticL Designs folder:
 
-1.2 Second create a new macro. (Macro > Macros > Create )
+>(e.g. C:/Users/<username>/AppData/Roaming/FreeCAD/v1-1/Mod/PyOpticL/Designs)
+
+1.2 'Create' a new macro with filetype '.py'
 
 ```python
-example_baseplate.py
+quick_baseplate.py
 ```
 
-<img width="485" height="386" alt="image" src="https://github.com/user-attachments/assets/e62f1270-847b-4ac6-ab91-a5187c54bb8e" />
-
+<img width="483" height="386" alt="image" src="https://github.com/user-attachments/assets/a63551a5-da24-4384-b565-7986593bfad6" />
 
 ### 1.1 Imports
 ```python
@@ -76,8 +78,7 @@ beam = example_baseplate.add(
 
 <img width="877" height="578" alt="image" src="https://github.com/user-attachments/assets/e32dfec6-d6e6-48ce-aa5a-056e688909d1" />
 
->'Execute' the macro to see your intermediate results (you can then use "CTRL+SHIFT+R" as you make edits).
-
+>'Execute' the macro (CTRL + F6) to see your results so far (you can then use "CTRL+SHIFT+R" as you make edits).
 
 The rotation parameter here can be given either as a single angle (which will be applied as a rotation about the z-axis), or as a tuple of three angles (which will be applied as rotations about the x, y, and z axes, in that order). The starting direction for all rotations is the positive x direction.
 
@@ -116,14 +117,14 @@ Whenever a beam splits, a zero is added to the index of the transmitted beam and
 ```python
 beam.add(
     waveplate(),
-    beam_index=0b10,
+    beam_index=0b10, #Transmitted beam
     distance=dim(30, "mm"),
     rotation=cardinal_angle["right"],
 )
 
 beam.add(
     mirror(),
-    beam_index=0b11,
+    beam_index=0b11, #Reflected beam
     distance=dim(30, "mm"),
     rotation=turn_angle["up-right"],
 )
@@ -180,14 +181,14 @@ beam.add(
 
 beam.add(
     waveplate(),
-    beam_index=0b10,
+    beam_index=0b10, #Transmitted beam
     distance=dim(30, "mm"),
     rotation=cardinal_angle["right"],
 )
 
 beam.add(
     mirror(),
-    beam_index=0b11,
+    beam_index=0b11, #Reflected beam
     distance=dim(30, "mm"),
     rotation=turn_angle["up-right"],
 )
@@ -198,12 +199,17 @@ if __name__ == "__main__":
 
 ## 4. Run the macro
 
+> You can press CTRL+F6  or hit the green play button ▶ if you are editing the macro or ...
+
 1. Open FreeCAD, and navigate to "Macro" > "Macros ..."   in the top bar  
    <img width="206" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/c89f2e84-e3f1-493b-bf53-f65630b40073">
 
-2. Select the location of your script in the "User macros location:" bar  
-   <img width="437" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/44872b2f-5568-49f5-a5fd-f2c80116e775">
+2. Ensure your macro is in the "User macros location:"  
+   <img width="386" height="50" alt="image" src="https://github.com/user-attachments/assets/5c717c15-79b1-416c-92f1-aa801a8cb1ac" />
 
 3. Now select your script in the list and hit "Execute"!  
-   <img width="491" alt="image" src="https://github.com/UMassIonTrappers/PyOptic/assets/103533593/731ee8da-2c4d-4d9a-a31a-9bfad642ba94">
+   <img width="479" height="211" alt="image" src="https://github.com/user-attachments/assets/c158553e-d0ce-49b4-a3c0-068e2faa1ad6" />
 
+## That's it! 
+
+Try running other designs in the macros folder to see more sophisticated layouts.
