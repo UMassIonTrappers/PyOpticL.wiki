@@ -7,17 +7,6 @@
    1. Raman 3 - Counter-propagating with Raman 1 and Raman 2 for two qubit gates
 1. **Fiber coupler** for monitoring wavelength on a wavemeter
 
-![image](https://github.com/user-attachments/assets/007e08d6-16f4-4cd9-8cb5-545e2b10a10d)
+<img width="980" height="320" alt="image" src="https://github.com/user-attachments/assets/a037d1ae-4b29-473d-a05a-379855711ba2" />
 
-https://github.com/UMassIonTrappers/PyOpticL/blob/v1-legacy/Design/Subsystem/Raman_subsystem.py
-
-**Function**
-
-```python
-def Raman_subsystem(x=0, y=0, angle=0, thumbscrews=True):
-    # # #422 Raman
-    ECDL(x=6.7 + x, y=26 + y, angle=270 + angle)    
-    ECDL_isolator_baseplate(x=4 + x, y=20.5 + y, angle=270 + angle)
-    singlepass(x=11 + x, y=14 + y, angle=180 + angle, thumbscrews=thumbscrews)
-    singlepass(x=10 + x, y=9 + y, angle=180 + angle, thumbscrews=thumbscrews)
-    Beam_pickoff(x=2.5 + x, y=3.5 + y, angle=-90 + angle, thumbscrews=thumbscrews)
+https://github.com/UMassIonTrappers/PyOpticL/blob/main/Designs/raman_subsystem.py
