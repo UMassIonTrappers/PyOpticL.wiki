@@ -77,8 +77,7 @@ In these cases, we are happy to add baseplate designs to a folder within the Git
 		
 1. **🚫 Avoid custom parts:** Use standard, modular components. PyOpticL's mission is to provide highly modular layout tools and a reliance on highly custom parts and mounts goes directly against its main purpose!
 		
-1. **🍴 Submit changes via fork**: if you need to modify `optomech.py`, do so in a fork and submit a pull request once tested. 
-( See Modifying `optomech.py` below)
+1. **🍴 Submit changes via fork**: if you need to modify the PyOpticL library itself (not just create a new design), do so in a fork and submit a pull request once tested. 
 		
 1. **Maintain Modularity:** Every part should be a distinct element to ensure modularity and compatibility with other baseplate elements. Groups of elements automatically become a new baseplate!
 		
@@ -97,17 +96,7 @@ Researchers expanding PyOpticL to support larger-scale system designs or broader
 	
 ## **🔭 Stay within scope** 
 PyOpticL is not a physics engine or a full optical simulation. Extensions for interoperability (e.g., with other simulation engines) should be developed in forks.
-
-## Modifying `optomech.py`
-
-The optomech.py file is central to PyOpticL. It defines parts that are widely available or easy to 3D print. To keep collaboration and iteration simple:
-		
-1. **🧩 Use general, standard components:** Name parts using manufacturer terminology
-			
-1. **📏 Ensure Accuracy:** Optical centers and angles must be carefully measured _in_ CAD
-
-1. **🧱 Ensure Modularity:** New components should be self-contained and must not break or modify existing functionality
-		
+	
 ## Large System Development 
 
 Larger systems should be structured as nested, modular subsystems composed of baseplates.
@@ -120,15 +109,24 @@ Larger systems should be structured as nested, modular subsystems composed of ba
 1. **🎯 Grid Alignment:**
    1. Align beam handoff between plates to the table grid.
    1. Even fiber couplers should respect the grid for modularity
-	
+
+
+## 3. Adding new CAD models to the PyOpticL Library (Editing thorlabs.py etc.)
+
+Files like thorlabs.py are central to PyOpticL. They defines parts that are widely available or easy to 3D print. To keep collaboration and iteration simple:
 		
-# How to Contribute to `optimech.py`
+*  **🧩 Use general, standard components:** Name parts using manufacturer terminology
+			
+*  **📏 Ensure Accuracy:** Optical centers and angles must be carefully measured _in_ CAD
+
+*  **🧱 Ensure Modularity:** New components should be self-contained and must not break or modify existing functionality
+
 	
 1. JOIN THE DISCORD and let us know what you are working on!
 	
 1. 🍴 Fork the PyopticL repository
 	
-1. Make local changes to the `optomech.py` file following the [Model Import Guide](https://github.com/UMassIonTrappers/PyOpticL/wiki#model-import-guide)
+1. Make local changes to the `thorlabs.py` file following the [Model Import Guide](https://github.com/UMassIonTrappers/PyOpticL/wiki#model-import-guide)
 	
 	a. Keep your changes contained to modular blocks of code that can be efficiently reviewed and merged
 		
@@ -137,3 +135,6 @@ Larger systems should be structured as nested, modular subsystems composed of ba
 1. When you have a working baseplate, request to merge your changes into PyOpticL
 	
 1. If you wish to push a new baseplate, place it in the baseplate folder as part of the merge request
+
+
+	
