@@ -14,6 +14,49 @@ Please tell us what you are working on and what you are trying to achieve with P
 
 ---
 
+# How to Clone Repo within FreeCAD Macro folder
+
+1. Install FreeCAD, Python, Git, and an editor (e.g. Visual Studio Code)
+
+2. [Install PyOpticL Addon via FreeCAD Add on Manager](https://github.com/UMassIonTrappers/PyOpticL#getting-setup)
+
+3. Open a terminal and navigate to the FreeCAD Macros folder created by the installation (insert your USERNAME!)
+```bash
+cd C:\Users\USERNAME\AppData\Roaming\FreeCAD\v1-1\Mod
+```
+
+4. Set the directory as a safe directory (insert your USERNAME!)
+```bash
+git config --global --add safe.directory C:/Users/USERNAME/AppData/Roaming/FreeCAD
+```
+
+5. Rename the installed PyOpticL folder as a backup
+```bash
+ren "PyOpticL" "PyOpticL_backup"
+```
+
+6. Clone the repo:
+```bash
+git clone https://github.com/UMassIonTrappers/PyOpticL.git
+```
+
+7. Verify clone was successful:
+```bash
+cd PyOpticL
+git status
+```
+ 
+You should see:
+
+```bash
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+---
+
 # Types of contributions
 
 ## Baseplates
