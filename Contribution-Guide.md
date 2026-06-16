@@ -35,7 +35,7 @@ git config --global --add safe.directory C:/Users/USERNAME/AppData/Roaming/FreeC
 ren "PyOpticL" "PyOpticL_backup"
 ```
 
-6. Clone the repo:
+6. Clone the repo (or fork initially):
 ```bash
 git clone https://github.com/UMassIonTrappers/PyOpticL.git
 ```
