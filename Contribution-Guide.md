@@ -30,7 +30,7 @@ cd C:\Users\USERNAME\AppData\Roaming\FreeCAD\v1-1\Mod
 git config --global --add safe.directory C:/Users/USERNAME/AppData/Roaming/FreeCAD
 ```
 
-5. Rename the installed PyOpticL folder as a backup
+5. Rename the installed PyOpticL folder as a backup (or just delete it...)
 ```bash
 ren "PyOpticL" "PyOpticL_backup"
 ```
