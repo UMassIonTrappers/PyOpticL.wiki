@@ -1,3 +1,28 @@
+## Minimal working example baseplate
+```python
+from PyOpticL.beam_path import BeamPath
+from PyOpticL.layout import Component # Base class for all physical components
+from PyOpticL.library import Baseplate # Library of general-purpose baseplate component definition class
+from PyOpticL.utils import Dimension as dim # Unit handling system for distance quantities
+from PyOpticL.utils import cardinal_angle, fix_relative_imports, turn_angle # Dictionaries of angles for standard cardinal directions
+fix_relative_imports()
+from modules.half_inch_library import beamsplitter_cube, mirror, waveplate # Default component definitions (1/2 inch optics from Thorlabs)
+
+quick_baseplate = Component(label="Example Baseplate", 
+    definition=Baseplate(dimensions=(dim(100, "mm"), dim(100, "mm"), dim(1, "in")), optical_height=dim(0.5, "in"),),)
+
+beam = quick_baseplate.add(BeamPath(label="422nm Laser", wavelength=422), position=(0, dim(50, "mm"), 0), rotation=cardinal_angle["right"],)
+
+beam.add(beamsplitter_cube(),   beam_index=0b1, distance=dim(50, "mm"),rotation=cardinal_angle["right"],)
+beam.add(waveplate(),           beam_index=0b10,distance=dim(30, "mm"),rotation=cardinal_angle["right"],)
+beam.add(mirror(),              beam_index=0b11,distance=dim(30, "mm"),rotation=turn_angle["up-right"],)
+
+quick_baseplate.recompute()
+```
+
+<img width="300" src="https://github.com/user-attachments/assets/e574a665-78a3-4ac8-ba59-cdb25a40d86b" />
+
+
 ## 1. Create a new FreeCAD Macro
 
 PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'. 
@@ -7,9 +32,12 @@ PyOpticL designs are Python scripts that run inside FreeCAD as 'macros'.
 
 1.1 Change the "Users Macro Location" to the PyOpticL Designs folder
 
->(e.g. C:/Users/<username>/AppData/Roaming/FreeCAD/v1-1/Mod/PyOpticL/Designs)
->
->All the predesigned modular layouts should already be in this folder after installation.
+```
+C:/Users/USERNAME/AppData/Roaming/FreeCAD/v1-1/Mod/PyOpticL/Designs/
+```
+
+>All the predesigned modular layouts are in this folder after installation.
+
 
 1.2 'Create' a new macro with filetype '.py'
 
