@@ -1,4 +1,4 @@
-## Minimal working example baseplate
+## Quick baseplate
 ```python
 from PyOpticL.beam_path import BeamPath
 from PyOpticL.layout import Component # Base class for all physical components
@@ -8,11 +8,14 @@ from PyOpticL.utils import cardinal_angle, fix_relative_imports, turn_angle # Di
 fix_relative_imports()
 from modules.half_inch_library import beamsplitter_cube, mirror, waveplate # Default component definitions (1/2 inch optics from Thorlabs)
 
+#Create the baseplate
 quick_baseplate = Component(label="Example Baseplate", 
     definition=Baseplate(dimensions=(dim(100, "mm"), dim(100, "mm"), dim(1, "in")), optical_height=dim(0.5, "in"),),)
 
+#Add the laser beam
 beam = quick_baseplate.add(BeamPath(label="422nm Laser", wavelength=422), position=(0, dim(50, "mm"), 0), rotation=cardinal_angle["right"],)
 
+#Place optics along the beampath
 beam.add(beamsplitter_cube(),   beam_index=0b1, distance=dim(50, "mm"),rotation=cardinal_angle["right"],)
 beam.add(waveplate(),           beam_index=0b10,distance=dim(30, "mm"),rotation=cardinal_angle["right"],)
 beam.add(mirror(),              beam_index=0b11,distance=dim(30, "mm"),rotation=turn_angle["up-right"],)
