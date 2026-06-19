@@ -42,7 +42,7 @@ C:/Users/USERNAME/AppData/Roaming/FreeCAD/v1-1/Mod/PyOpticL/Designs/
 >All the predesigned modular layouts are in this folder after installation.
 
 
-1.2 'Create' a new macro with filetype '.py'
+1.2 Create a new macro with filetype '.py'
 
 ```python
 quick_baseplate.py
