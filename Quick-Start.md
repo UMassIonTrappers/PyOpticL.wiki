@@ -207,6 +207,35 @@ quick_baseplate.recompute()
 3. Now select your script in the list and hit "Execute"!  
    <img width="479" height="211" alt="image" src="https://github.com/user-attachments/assets/c158553e-d0ce-49b4-a3c0-068e2faa1ad6" />
 
+## 5. Export the CAD files 
+
+<img width="350"  src="https://github.com/user-attachments/assets/07ec9227-44f1-463d-9e40-a7d67690890c" />
+
+<br>
+
+<img width="100" src="https://github.com/user-attachments/assets/c21cd9eb-720a-4c82-9f2b-3db434d366e1" />
+
+<br>
+
+<img width="206" height="31" alt="image" src="https://github.com/user-attachments/assets/f1e84322-7369-4b25-bde1-99e2f465b2a1" />
+
+Use the PyOpticL workbench to export the CAD files as '.stl'. The CAD for the baseplate and all of the adapters are automatically placed in your downloads folder. 
+
+<img width="350" src="https://github.com/user-attachments/assets/e22e5ad5-2bb9-4a77-bdab-6f5c67b17c20" />
+
+<br>
+
+<img width="350" src="https://github.com/user-attachments/assets/74304fc8-b015-4356-a1a7-b804879eb884" />
+
+
+## 6. Manufacture your parts (CNC or 3D print)
+
+We recommend having your baseplates CNC'd out of aluminum for the best stability (see our publication in Quantum for details).
+We have found that 3D printing the adapters is sufficient. We use resin printing (again see our publication for details). 
+
+However, if you just want to prototype your baseplate and the adapters, it is very fast to 3D print the baseplate to ensure everything 'fits'. 
+
+
 ## That's it! 
 
 Try running other designs in the [macros folder](https://github.com/UMassIonTrappers/PyOpticL/tree/main/Designs/modules) to see more sophisticated layouts.
