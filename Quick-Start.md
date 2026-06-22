@@ -25,6 +25,20 @@ quick_baseplate.recompute()
 
 <img width="300" src="https://github.com/user-attachments/assets/e574a665-78a3-4ac8-ba59-cdb25a40d86b" />
 
+## 0. Install FreeCAD and add PyOpticL as an Addon (see [Getting started](https://github.com/UMassIonTrappers/PyOpticL/tree/main#getting-setup))
+
+i. Install FreeCAD, Python, and Git
+
+ii. Add PyOpticL as a custom addon repository in FreeCAD
+
+iii. Under Edit>Preferences>Addon Manager>Custom Repositories, click the plus icon and enter the following information:
+ * Repository URL: https://github.com/UMassIonTrappers/PyOpticL.git
+ * Branch: main
+ * Press OK to save settings
+
+iv. Install the PyOpticL library In the Addon Manager (Tools>Addon Manager), search for "PyOpticL" and click install.
+>Note: if you get an error related to git, try disabling it - Edit>Preferences>Addon Manager>Disable git
+
 
 ## 1. Create a new FreeCAD Macro
 
